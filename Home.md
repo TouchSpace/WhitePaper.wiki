@@ -1,0 +1,37 @@
+# 1. Project Background
+## 1.1 The New Future of Web 3.0 in the Digital Space
+### 1.1.1 Development of Web 3.0 Technology
+The rise of Web 3.0 is a response to the traditional centralized model of the internet. People have begun to recognize the importance of decentralization, user autonomy, data privacy, and digital assets. These factors collectively drive Web 3.0 into the mainstream, making it a notable direction for the future of the internet.
+
+In the Web 1.0 era, the internet was seen as an information publishing platform, with web content primarily in static form. Users played a passive role as observers, only receiving information without the ability to interact or update website content.
+
+The advent of Web 2.0 changed this landscape. During this phase, the internet became more democratic and free, transforming users from observers into active participants. The rise of applications like social media, blogs, and online collaboration tools allowed users to create, share, comment on, and modify content, breaking the one-way flow of information and creating an interactive network.
+
+Web 3.0 represents a further development. It emphasizes freedom, security, and decentralization. In Web 3.0, users have greater control and can participate in the platform's governance to ensure fairness and transparency. Decentralized technologies like blockchain are widely used to ensure the security of data and transactions, reducing reliance on centralized authorities. This also creates opportunities for new economic models and digital assets, enabling people to participate more freely in the digital economy.
+
+In summary, Web 3.0 is a decentralized and user-centric internet model that emphasizes freedom, privacy, security, and user autonomy. It is a response to the traditional centralized internet model, reflecting people's pursuit of digital freedom and openness, as well as a rethinking of the future direction of the internet. Behind Web 3.0 is a desire for freedom and equality, as well as improvements and innovations in existing network architectures.
+
+## 1.1.2 The Value Proposition of Web 3.0
+The evolution from Web 1.0 to Web 2.0 and now to Web 3.0 signifies the continuous upgrading of internet development concepts, reflecting people's ongoing pursuit of the internet and their desire for freedom.
+
+In the current internet ecosystem, Web 3.0 has multiple definitions to meet the value propositions of various stakeholders. In the broad sense, Web 3.0 represents the next generation of the internet, while in a narrow sense, Web 3 refers to the global blockchain industry ecosystem. The two core value propositions of Web 3.0 are digital assetization and decentralization.
+
+Firstly, from the perspective of digital assetization, Web 3.0 emphasizes the circulation of value. It believes that digital property rights in the digital space should be able to circulate efficiently, allowing anyone to create, share, and acquire value on the internet. This means that users can own and trade various digital assets, such as cryptocurrencies, NFTs, digital identities, etc. Web 3.0 encourages people to digitize physical and virtual assets for more convenient exchange on a global scale, promoting the prosperity of the digital economy. This value proposition emphasizes individual freedom to create and share value.
+
+Secondly, from the perspective of decentralization, Web 3.0 emphasizes open collaboration. It believes that internet application services at all levels, including technology, data, intellectual property, algorithm code, functional interfaces, financial markets, etc., should be open enough for ordinary users to participate in the production, exchange, and consumption of internet application services. This means no longer relying on intermediary institutions or centralized platforms, and users can directly interact and cooperate to ensure data security and privacy, achieving individual autonomy control. This value proposition reflects people's desire for a more open, transparent, and fair internet, emphasizing individual freedom and rights.
+
+In conclusion, the core value propositions of Web 3.0 are digital assetization and decentralization. It represents the next stage of internet development, emphasizing individual freedom to create and share value and the principle of decentralization. The ideology of Web 3.0 aims to build a more open, free, secure, and equal digital world where everyone can participate to maximize individual freedom. This development trend reflects people's ongoing pursuit of digital freedom and autonomy, marking the entry of the internet into a more free and democratic era.
+
+### 1.1.3 Meeting the Future Needs of the Digital Space with Web 3.0
+The evolution of the internet has continuously shaped our digital lives, leading to significant changes in people's needs in the digital space. Web 3.0 represents the future of the digital space, a future filled with endless possibilities of technological innovation, and it closely aligns with new expectations and demands for technology ethics, digital democracy, and personalized experiences.
+
+### Demand for Ethical Tech
+Technology is a powerful engine for societal progress, but it comes with a set of ethical and social issues. With the development of the internet, people have started to pay more attention to the ethics and social responsibility of technology. Web 3.0 has emerged to meet the core demand for ethical technology. People desire a digital space that not only provides convenience and entertainment but also ensures privacy, data security, and information transparency. Web 3.0, through technologies like blockchain, emphasizes the security and transparency of the digital space, meeting people's need for technology ethics.
+
+### Demand for Open Collaboration
+Another core demand of Web 3.0 is open collaboration. In the era of Web 2.0, internet application services were often monopolized by a few large platforms, leaving regular users with passive consumption. However, people hope to actively participate in shaping the digital space and decision-making processes. Web 3.0 emphasizes open collaboration, allowing users to become co-creators of the internet ecosystem. Regular users can participate in the development, exchange, and consumption of application services at various levels, breaking away from reliance on intermediaries or centralized platforms. This collaboration principle promotes the democratization and decentralization of the digital space.
+
+### Demand for Digital Natives
+With the emergence of a new generation, there is a growing demand for digital nativeness. This generation has grown up in a digital environment and has a higher affinity for the digital space. They are accustomed to online socializing, virtual worlds, and digital assets, desiring a more digital and personalized internet. Web 3.0 caters to this demand by providing more opportunities for digital assets, virtual worlds, and social experiences, making digital natives feel more at ease and comfortable.
+
+In this new era, we are collectively committed to shaping a digital space that aligns with people's expectations, aiming to achieve technology ethics, digital democracy, and richer digital experiences. This future is filled with endless possibilities of technological innovation and opens up unprecedented digital spaces.
