@@ -161,7 +161,7 @@ In Touch Space scenarios, user representation is in the form of NFTs.
 Touch Space's NFTs are created using innovative technologies like SBT and ERC-6551. As a result, the NFTs produced can serve as proof of identity and function as wallets. These wallets are referred to as "Token Bound Accounts" (TBA), with control delegated to NFT holders, allowing them to initiate on-chain operations. This enables Touch Space users to conveniently use their "TBA wallets" to store earned tokens or other NFT assets.
 
 For example, as shown in the diagram below, you can store ETH or even other NFTs within Azuki's TBA. Additionally, as a "wallet," TBAs can also be used for interaction within dApps.
-![](<a href="https://sm.ms/image/j6ZR2DN3uqMw9HQ" target="_blank"><img src="https://s2.loli.net/2023/10/02/j6ZR2DN3uqMw9HQ.jpg" ></a>)
+![](https://sm.ms/image/j6ZR2DN3uqMw9HQ][img]https://s2.loli.net/2023/10/02/j6ZR2DN3uqMw9HQ.jpg)
 Through TBAs, Touch Space users can efficiently complete a series of on-chain actions in the scenarios.
 
 **Social**
