@@ -4,15 +4,15 @@
 
 ### 1.1.1 Development of Web 3.0 Technology
 
-The rise of Web 3.0 is a response to the traditional centralized model of the internet. People have begun to recognize the importance of decentralization, user autonomy, data privacy, and digital assets. These factors collectively drive Web 3.0 into the mainstream, making it a notable direction for the future of the internet.
+The emergence of Web 3.0 is a response to the traditional centralized internet model. It highlights the importance of decentralization, user autonomy, data privacy, and digital assets. These factors collectively push Web 3.0 into the public eye, making it a notable direction for the future development of the internet.
 
-In the Web 1.0 era, the internet was seen as an information publishing platform, with web content primarily in static form. Users played a passive role as observers, only receiving information without the ability to interact or update website content.
+During the Web 1.0 era, the internet was primarily seen as an information dissemination platform with web content mainly in static form. Users played a passive role, merely serving as observers who could not interact or update website content.
 
-The advent of Web 2.0 changed this landscape. During this phase, the internet became more democratic and free, transforming users from observers into active participants. The rise of applications like social media, blogs, and online collaboration tools allowed users to create, share, comment on, and modify content, breaking the one-way flow of information and creating an interactive network.
+The advent of Web 2.0 changed this landscape. The internet became more democratic and free during this phase. Users transformed from observers into active participants. The rise of applications like social media, blogs, and online collaboration tools empowered users to create, share, comment, and modify content, breaking the unidirectional flow of information and creating an interactive network.
 
-Web 3.0 represents a further development. It emphasizes freedom, security, and decentralization. In Web 3.0, users have greater control and can participate in the platform's governance to ensure fairness and transparency. Decentralized technologies like blockchain are widely used to ensure the security of data and transactions, reducing reliance on centralized authorities. This also creates opportunities for new economic models and digital assets, enabling people to participate more freely in the digital economy.
+Web 3.0 represents further development. It emphasizes freedom, security, and decentralization. In Web 3.0, users have greater control, participating in the platform's governance to ensure fairness and transparency. Decentralization technologies like blockchain are widely applied to ensure the security of data and transactions, reducing dependence on centralized authorities. This also creates opportunities for new economic models and digital asset development, enabling people to participate more freely in the digital economy.
 
-In summary, Web 3.0 is a decentralized and user-centric internet model that emphasizes freedom, privacy, security, and user autonomy. It is a response to the traditional centralized internet model, reflecting people's pursuit of digital freedom and openness, as well as a rethinking of the future direction of the internet. Behind Web 3.0 is a desire for freedom and equality, as well as improvements and innovations in existing network architectures.
+In summary, Web 3.0 is a decentralized and user-driven internet model, emphasizing freedom, privacy, security, and user autonomy. It responds to the traditional centralized internet model and reflects the pursuit of digital freedom and openness, as well as a rethinking of the future direction of the internet. Behind Web 3.0 is the desire for freedom and equality and innovations and improvements in the existing network architecture.
 
 ## 1.1.2 The Value Proposition of Web 3.0
 
@@ -41,370 +41,508 @@ With the emergence of a new generation, there is a growing demand fo
 
 In this new era, we are collectively committed to shaping a digital space that aligns with people's expectations, aiming to achieve technology ethics, digital democracy, and richer digital experiences. This future is filled with endless possibilities of technological innovation and opens up unprecedented digital spaces.
 
-## 1.2 The Wave of the Metaverse Sweeping the Digital Nomads
+## 1.2 The Digital Nomads Riding the Wave of Web3.0
 
-### 1.2.1 Concept of Digital Nomads
+### 1.2.1 Concept of Digital Nomads
+As we witness the flourishing development of Web3.0, it becomes evident that this digital wave has sparked a revolutionary social transformation. Users can now escape their daily lives and enter the virtual world, gaining a second life. Web3.0 is no longer limited to virtual games and experiences; it has become a space for people to explore, interact, create, and live. The virtual world is becoming increasingly realistic, immersing users in limitless possibilities and experiences.
 
-As we examine the flourishing development of Web 3.0, it becomes evident that this digital wave has sparked a revolutionary social transformation. Users can now escape their daily lives and enter a virtual world, creating a second life for themselves. The metaverse is no longer just virtual games and experiences; it has become a place for exploration, interaction, creation, and life. The virtual world has become increasingly real, offering users infinite possibilities and experiences.
+During this process, an intriguing concept has emerged, known as "Digital Nomads." Digital Nomads are individuals who can freely roam, work, and live in Web3.0. They are no longer constrained by geographical locations and can establish their careers, social circles, and economic systems in the virtual world. The rise of Digital Nomads signifies a fundamental shift in work and lifestyle.
 
-In this process, an intriguing concept has emerged: "Digital Nomads." Digital nomads are individuals who can freely roam, work, and live in the metaverse. They are no longer restricted by geographical location and can establish their careers, social circles, and economic systems in the virtual world. The rise of digital nomads signifies a fundamental change in work and lifestyle.
+According to a report by MBO Partners, a company providing support services for independent workers, there are currently over 15 million Americans who identify as Digital Nomads, a 112% increase from 2019 when the number was 7.3 million.
 
-Digital nomads typically possess diverse skills and innovative spirits. They may be creators, entrepreneurs, educators, or social activists in virtual environments. They establish their virtual identities and careers using various tools and resources within the virtual world. The lifestyle and career choices of digital nomads are highly personalized, reflecting the ideals of traditional utopian concepts.
+![](https://s2.loli.net/2023/10/14/Rxtnbpdic9wa1QU.png)
 
-Although the lifestyle of digital nomads is attractive, it comes with challenges such as digital security, virtual identity management, and economic sustainability. However, this trend presents new opportunities for the convergence of the metaverse, hyperautomation, and digital nomadism. The virtual world can provide digital nomads with more tools and resources to address these challenges, while also offering businesses new ways to collaborate with digital nomads.
+Digital Nomads typically possess diverse skills and an entrepreneurial spirit. They can be creators, entrepreneurs, educators, or social activists within virtual environments. Using various tools and resources available in the virtual world, they have built their virtual identities and careers. The lifestyle and career choices of Digital Nomads are highly personalized, aligning with the ideals of traditional utopias.
 
-In this context, the metaverse is no longer just a virtual entertainment world; it is shaping our careers and social lifestyles. The rise of digital nomads reflects the transformation of the digital age and provides an opportunity to deeply explore the interaction between the metaverse, hyperautomation, and digital freedom. This will help us better understand and guide the future of the digital space.
+Although the Digital Nomad lifestyle is appealing, it also comes with challenges, such as digital security, virtual identity management, and economic sustainability. However, this trend presents new opportunities for the integration of Web3.0, hyper-automation, and remote work. The virtual world can provide Digital Nomads with more tools and resources to address these challenges while offering new avenues for collaboration with businesses.
 
-## 1.2.2 Size of the Digital Nomad Community
+In this context, Web3.0 is no longer just a virtual entertainment world; it is shaping our careers and social lifestyles. The rise of Digital Nomads reflects the transformation of the digital age and provides an opportunity to explore the interaction between Web3.0, hyper-automation, and remote work, contributing to a better understanding and leadership in the future of digital space.
 
-Data indicates that there are currently 35 million digital nomads worldwide. The organization "Global DNX," dedicated to borderless digital nomadism, has predicted that by 2035, the global population adopting a digital nomadic lifestyle or remote work will reach 1 billion.
+### 1.2.2 Size of the Digital Nomad Community
+Data indicates that there are currently 35 million Digital Nomads worldwide. The borderless Digital Nomad organization "Global DNX" previously projected that by 2035, the number of global Digital Nomads or individuals adopting the Digital Nomad lifestyle for remote work will reach 1 billion.
 
-**Diversity and Dispersion**
-The digital nomad community is highly diverse, including freelancers, creators, remote workers, virtual social activists, digital artists, and more. They come from various professional backgrounds and industries, making their scale extensive.
+![](https://s2.loli.net/2023/10/14/Vkt4Kh7yIYNjR6s.png)
 
-**Virtual Social Platforms**
-Social media and virtual social platforms such as social VR applications, virtual conferencing tools, and online collaboration platforms have become the primary channels for digital nomads' communication and work. The growth of these platforms is closely related to the increase in the digital nomad population.
+**Diversity and Dispersion**
+The Digital Nomad community is highly diverse, including freelancers, creators, remote workers, virtual social activists, digital artists, and more. They come from various professional backgrounds and industries, making the community even more extensive.
 
-**Increasing Popularity**
-With the rise of the metaverse and hyperautomation, more people are beginning to recognize the appeal of the digital nomad lifestyle. Media exposure of this trend continues to rise, inspiring more people to try this new type of work and lifestyle.
+**Virtual Social Platforms**
+Social media and virtual social platforms, such as social VR applications, virtual meeting tools, and online collaboration platforms, have become the primary means of communication and work for Digital Nomads. The growth of these platforms is closely linked to the increasing number of Digital Nomads.
 
-**Transformation of Conventional Work**
-Some traditional professions, such as programming, design, marketing, and consulting, are increasingly leaning toward remote work and virtual offices, allowing more people to become digital nomads.
+**Gaining Popularity**
+With the rise of Web3.0 and hyper-automation, more people are recognizing the appeal of the Digital Nomad lifestyle. The media's increasing coverage of this trend has encouraged more individuals to explore this new way of working and living.
 
-**Rise of Independent Workers**
-Freelancers and independent workers are increasingly using the internet and virtual work environments, becoming part of the digital nomad community. This trend is growing globally.
+**Transformation of Conventional Work**
+Some traditional professions, like programming, design, marketing, and consulting, are gradually shifting toward remote work and virtual offices, allowing more individuals to become Digital Nomads.
 
-**Driver of Transformation**
-Global events such as the COVID-19 pandemic have accelerated the adoption of remote work and digital work methods, contributing to the growth of the digital nomad community.
+**Increasing Independent Workers**
+Freelancers and independent workers are increasingly leveraging the internet and virtual work environments, becoming a part of the Digital Nomad community. This trend is growing globally.
 
-## 1.3 The Metaverse Rejects Burnout
+**Drivers of Change**
+Global events, such as the COVID-19 pandemic, have accelerated the adoption of remote and digital work, contributing to the growth of the Digital Nomad community.
 
-The metaverse is a realm of digital creation where virtual worlds offer people endless possibilities. In real life, the culture of burnout may create feelings of constraint and anxiety, demanding constant competition, and busy work in pursuit of standardized success. However, in the digital space of the metaverse, people can break free from these conventional constraints.
+##1.3 Web3.0 Rejects Burnout
+Web3.0 is a digital realm of creation, where the virtual world opens up endless possibilities for individuals. In real life, the culture of burnout can make people feel confined and anxious, requiring constant competition, busy work, and the pursuit of standardized success. According to a survey report by Zhaopin.com, 42.20% of working professionals believe that burnout is severe, 31.00% feel workplace exhaustion, and 20.1% are noticeably unhappy due to "nepotism" and workplace relationships.
 
-**Virtual Identity and Freedom of Expression**
-In the metaverse, individuals can shape their virtual identities without the limitations of real-life identities and social pressures. This means people can express their interests, creativity, and ideas without worrying about societal labels or expectations. This freedom helps escape burnout by providing a space free from societal pressures, encouraging individuals to pursue a more authentic and fulfilling life.
+![](https://s2.loli.net/2023/10/14/AdXMFByR7Tbl2Zn.png)
 
-**Diversity and Inclusivity**
-The virtual worlds within the metaverse are places of diversity and inclusivity, unbound by race, gender, nationality, or other social factors. Here, people can interact with individuals from around the world, experience different cultures and perspectives, breaking away from the limitations of burnout and fostering understanding and inclusiveness.
+However, in the digital space of Web3.0, people can break free from these conventional constraints.
 
-**Virtual Socialization and Collaboration**
-The metaverse offers opportunities for virtual socialization and collaboration, allowing people to build relationships, participate in projects, and collaborate on creative endeavors within virtual environments. This socialization and collaboration are not limited by geographical location, enabling people to escape the typical work pressures and choose suitable partners and collaboration methods freely.
+**Virtual Identity and Expression**
+In Web3.0, individuals can shape their virtual identities without the limitations of real-life identities and societal pressures. This means people can express their interests, creativity, and ideas without worrying about social labels or expectations. This freedom helps escape burnout, as it provides a space away from societal pressures, encouraging individuals to pursue a more authentic and fulfilling life.
 
-**Virtual Economy and Entrepreneurship Opportunities**
-The metaverse hosts a virtual economy where people can make a living by creating, trading, and selling digital content. This opens doors for independent entrepreneurship without the need for a traditional office space. These entrepreneurial opportunities allow individuals to gain more autonomy and control, reducing the professional pressures associated with burnout.
+**Diversity and Inclusivity**
+The virtual world in Web3.0 is a place of diversity and inclusivity, unrestricted by race, gender, nationality, or other societal factors. Here, people can interact with individuals from around the world, experience different cultures and perspectives, helping break the limitations of burnout and promoting understanding and inclusivity.
 
-**Virtual Leisure and Entertainment**
-The metaverse is not only a place for work and socializing but also a paradise for leisure and entertainment. People can participate in various forms of entertainment, such as concerts, sports events, art exhibitions, within virtual reality worlds. These entertainment options are not only more diverse but also help alleviate the monotony of life associated with burnout.
+**Virtual Socialization and Collaboration**
+Web3.0 offers opportunities for virtual socialization and collaboration, allowing people to establish relationships, participate in projects, and engage in cooperative creations in virtual environments. This form of socialization and collaboration is not limited by geographical location, enabling individuals to escape the usual work pressures and freely choose partners and collaboration methods.
 
-In conclusion, the metaverse offers a highly customizable digital space where people can escape the societal pressures and limitations that lead to burnout. In this virtual world, individuals can freely express themselves, explore diversity, build virtual social relationships, pursue innovation and entrepreneurship, and enjoy leisure and entertainment. This escape from burnout provides new opportunities and possibilities, improving the balance between work and life, reducing anxiety and stress, and allowing people to shape their lives more satisfyingly.
+**Virtual Economy and Entrepreneurial Opportunities**
+Web3.0 features a virtual economy, where individuals can earn a living through the creation, trading, and sale of digital content. This provides opportunities for entrepreneurship without the need for a fixed office. This entrepreneurial opportunity allows individuals to achieve more autonomy and control, reducing the professional pressures that lead to burnout.
 
-## 1.4 Touch Space: The Digital Space for Digital Nomads
+**Virtual Leisure and Entertainment**
+Web3.0 is not just a place for work and socializing; it is also a paradise for leisure and entertainment. People can participate in various recreational activities in the virtual world, such as concerts, sports events, art exhibitions, offering diverse entertainment options and alleviating the monotony of life caused by burnout.
 
-Touch Space is an innovative metaverse platform with a vision to provide digital nomads with a brand-new, highly customizable digital space where they can realize their career aspirations, build meaningful social networks, freely pursue entrepreneurship, and explore endless innovative opportunities.
+In summary, Web3.0 provides a highly liberated digital space that allows individuals to escape the societal pressures and constraints of burnout. In this virtual world, individuals can freely express themselves, explore diversity, build virtual social relationships, pursue innovation and entrepreneurship, and enjoy leisure and entertainment. This escape from burnout provides new opportunities and possibilities, contributing to a better work-life balance, reducing anxiety and stress, and allowing individuals to shape their lives more freely.
 
-The founding of Touch Space is rooted in the following core motivations:
+## 1.4 Touch Space: The Digital Space for Digital Nomads
 
-**Escaping Burnout Culture**
-We are well aware of the stress and anxiety brought by the culture of burnout in modern society. Recognizing society's increasing demands on work and life, we are determined to provide an alternative choice:a digital space that allows people to escape the constraints of burnout culture.
+Touch Space is an innovative Web3.0 platform with a vision to provide Digital Nomads with a highly liberated digital space where they can realize their career ambitions, build meaningful social networks, freely pursue entrepreneurship, and explore limitless opportunities.
 
-**The Rise of the Metaverse**
-With the emergence of the metaverse concept, we quickly realized that the metaverse is a crucial component of the future digital society. One of the primary goals of Touch Space is to actively engage and shape this trend, providing a safe and opportunity-rich metaverse home for digital nomads.
+The establishment of Touch Space is rooted in the following core motivations:
 
-**Meeting the Needs of Digital Nomads**
-Digital nomads represent an emerging force in the digital age, seeking freedom, innovation, and virtual socialization. One of our goals in creating Touch Space is to meet the diverse needs of digital nomads, enabling them to better pursue their aspirations.
+**Escaping Burnout Culture**
+We deeply understand the stress and anxiety brought by the culture of burnout in modern society. Observing the continuous demands of society regarding work and life, we are determined to provide a counter-trend choice, a digital space that allows people to escape the constraints of burnout culture.
 
-We believe that the metaverse is the core of the future digital era, and digital nomads are essential components of this era. Therefore, we founded Touch Space with the aim of becoming the ideal place for digital nomads, offering them a safe haven to escape burnout culture and reshape the entrepreneurial environment for humanity.
+**The Rise of Web3.0**
+With the emergence of the concept of Web3.0, we quickly realized that Web3.0 is a vital component of the future digital society. One of the founding purposes of Touch Space is to actively engage in and shape this trend, providing Digital Nomads with a safe and opportunity-filled home in Web3.0.
 
-# 2. Touch Space
+**The Needs of Digital Nomads**
+Digital Nomads are a rising force in the digital age, seeking freedom, innovation, and virtual social interaction. One of our goals in creating Touch Space is to meet the diverse needs of Digital Nomads, enabling them to better pursue their aspirations.
 
-## 2.1 About Us
+We believe that Web3.0 is the core of the future digital age, and Digital Nomads are a vital part of this era. Therefore, we founded Touch Space with the commitment to become the ideal place for Digital Nomads, offering them a safe haven to escape the culture of burnout and reshaping the entrepreneurial environment for humanity.
 
-### 2.1.1 Touch Space
+# 2. Touch Space
 
-Touch Space is a new metaverse platform aimed at creating a free, diverse, and inclusive virtual world for digital nomads. It provides opportunities for entrepreneurship, virtual socialization, digital economy, and virtual entertainment, helping them break free from the constraints of burnout culture and achieve their personal and professional dreams. Touch Space is the home for digital nomads in the metaverse, an entrepreneurial paradise that encourages innovation and collaboration, bringing unprecedented possibilities to the social and work dynamics of the digital age.
+## 2.1 About Us
 
-### 2.1.2 Together-Labs
+"Touch Space" is a brand-new Web 3.0 platform designed to create a free, diverse, and inclusive virtual ecosystem for digital nomads. This platform offers a wide range of opportunities, including entrepreneurship, virtual social interaction, the digital economy, and virtual entertainment. It aims to help digital nomads break free from the limitations of overwork culture and realize their personal and career development dreams.
 
-Together-Labs: Pioneering Metaverse Technology Developers. 
-In the wave of digitization, the metaverse has become an exciting concept, gradually changing our ways of socializing, working, and entertaining. In this innovative and opportunity-rich field, Together-Labs has emerged as a key force responsible for the technical development of Touch Space, becoming a crucial driver of metaverse development. 
+"Touch Space" can be seen as the ideal digital home for digital nomads in the Web 3.0 era. It encourages innovation and collaboration, creating a unique entrepreneurial paradise. This platform provides unprecedented possibilities for the social and work methods of the digital age, offering users an entirely new digital life experience.
 
-Together-Labs is not only the team responsible for the technical development of Touch Space but also a pioneer in the field of metaverse technology. Their mission is to connect innovators and venture capital firms worldwide to explore the future of the metaverse together. Together-Labs provides an open innovation platform, offering opportunities for digital nomads, developers, and entrepreneurs to collectively drive the development of the metaverse ecosystem. 
+## 2.2 Platform Features
 
-The development of Together-Labs has been greatly supported by a prominent web3.0 venture capital firm from Singapore - Angel Investors. Angel Investors Ventures not only led the investment in Together-Labs but also plays a significant role in advancing the metaverse field. Known for its focus on web3.0 technology, Angel Investors Ventures not only focuses on the metaverse but also invests in a range of innovative projects in various fields, including blockchain, virtual reality, artificial intelligence, and digital art. Their portfolio consists of numerous companies that excel in different domains.
+**Blockchain Technology Assurance**
+Touch Space utilizes advanced blockchain technology to provide users with exceptional security and trustworthiness. Blockchain technology ensures the transparency of all transactions and activities on the platform, allowing users to easily track their transaction history, thereby eliminating unnecessary uncertainties. Furthermore, the decentralized nature of blockchain empowers users with greater control, enabling them to better protect personal privacy and gain more autonomy.
 
-## 2.2 Platform Features
+**Platform Token Incentives**
+The platform token of Touch Space is not only a means of payment but also a motivator for active participation in the development of the platform ecosystem. Users engaging in platform activities, completing tasks, providing valuable content, and actively participating in social interactions have the chance to earn platform token rewards. This incentive mechanism helps build a thriving community, encouraging users to actively participate and collectively create a more valuable platform.
 
-**Blockchain Technology Guarantee**
-Touch Space utilizes advanced blockchain technology to provide users with exceptional security and reliability. Blockchain technology ensures transparency for all transactions and activities on the platform, allowing users to easily trace their transaction history, thus eliminating unnecessary uncertainties. Additionally, the decentralized nature of blockchain empowers users with greater control over their personal privacy, granting them increased autonomy.
+**Opportunities for Freelance Work**
+Digital nomads within the Touch Space environment have a wide array of opportunities for freelance work, whether in remote project collaborations or sharing skills and consulting. The platform's smart contract mechanism ensures the security and fairness of all transactions, providing digital nomads with a source of income that is both flexible and stable. This flexibility helps users better balance work and life, converting work into a rewarding experience and income.
 
-**Platform Token Incentives**
-Touch Space's platform token serves not only as a means of payment but also as a driving force for active participation in the platform's ecosystem. Users have the opportunity to earn platform tokens by participating in platform activities, completing tasks, providing valuable content, and engaging in social interactions. This incentive mechanism helps establish a thriving community, encouraging users to actively participate and collectively create a more valuable platform.
+**Diverse Work Requirements**
+Touch Space not only offers a platform for digital nomads to find job opportunities but also provides a channel for businesses and individuals to post various work requirements. The platform's task matching mechanism quickly connects digital nomads with suitable partners, facilitating project success and providing more business and collaboration opportunities for digital nomads and job demanders.
 
-**Freelance Work Opportunities**
-Digital nomads in Touch Space's scenarios have a wide range of freelance work opportunities, whether through remote project collaborations or skill sharing and consulting. The platform's smart contract mechanism ensures the security and fairness of all transactions, providing digital nomads with a source of income that is both free and stable. This flexibility helps users achieve a better work-life balance and transform work into beneficial experiences and profits.
+**Community and Reputation Building**
+Touch Space encourages users to actively engage in the community ecosystem, share experiences, exchange collaboration opportunities, and build robust social networks. Our rating and reputation system is designed to ensure good user reputation and high-quality service standards. This helps establish trust, improves cooperation efficiency among users, and motivates more users to actively engage in the platform ecosystem.
 
-**Diverse Work Needs**
-Touch Space not only provides a platform for digital nomads to find job opportunities but also offers channels for businesses and individuals to publish various work requirements. The platform's task matching mechanism can quickly connect digital nomads with suitable partners, driving project success and providing more business and collaboration opportunities for digital nomads and work demand providers.
+**Blockchain Insurance**
+Touch Space offers blockchain insurance to investors, an innovative insurance approach using smart contracts and blockchain technology. It provides higher transparency and efficiency. Blockchain insurance not only guards against systemic risks but also offers investors more insurance choices to protect their rights. This innovative form of insurance provides users with an additional sense of security and confidence.
 
-**Community and Reputation Building**
-Touch Space encourages users to actively participate in the community ecosystem, share experiences, exchange collaboration opportunities, and build robust social networks. The platform's rating and reputation system aims to ensure good user reputation and high-quality service standards, helping build trust, improve cooperation efficiency among users, and encourage more users to actively engage in the platform ecosystem.
+Touch Space's vision is to become the top choice for digital nomads, connecting global independent workers with high-quality job opportunities. We firmly believe that, with the decentralized nature of blockchain and the incentive mechanism of platform tokens, the limitations of traditional work models will be broken, ushering in a new era of digital nomads, offering users more autonomy, transparency, and opportunities.
 
-**Blockchain Insurance**
-Touch Space offers blockchain insurance for investors, an innovative insurance method that utilizes smart contracts and blockchain technology for increased transparency and efficiency. Blockchain insurance not only protects against systemic risks but also provides investors with more insurance options to safeguard their interests, offering users additional security and confidence.
+## 2.3 Touch Space Data Architecture
 
-2.3 Platform Application Features
-Touch Space introduces a unique comprehensive blockchain value management platform that combines traditional securities broker-dealers with blockchain securities dealers, incorporating concepts of insurance and DAO organization. It provides a completely new capital exchange and investment experience for corporate social financing and individual investors. Touch Space offers diverse and innovative features, covering corporate financing, coin value operation, blockchain insurance, and diversified financing businesses, ushering in a new era of digital capital exchange.
+The Touch Space platform collects and manages various types of user usage data, including business managers, marketing operators, data analysts, product managers (PMs), and other users, to support multi-level data analysis and application needs. These user access methods primarily include PC, mobile, and other terminals.
 
-In Touch Space scenarios, user representation is in the form of NFTs. This means that regardless of the role a user plays in Touch Space, they must first purchase a Touch Space NFT to become a genuine user of Touch Space. In the early stages, NFTs will be distributed to users through Mint. 
+The data governance on the Touch Space platform covers several critical aspects to ensure data security and stability. These aspects include data asset management, data quality management, system security management, system operations and maintenance management, and access authorization management. These measures help prevent unauthorized data access and maintain data integrity.
+
+At the application level, the Touch Space platform supports data open sharing, data application products, and public opinion applications. This means that platform data is not only used for internal decision-making but can also be shared and applied through external systems, community platforms, C2B platforms, third-party systems, and other external systems.
+
+In the data domain, the Touch Space platform conducts in-depth analysis of data stored at the data storage layer. This includes market analysis, revenue statistics analysis, supply and demand trend analysis, user information analysis, mature data analysis, and traffic data analysis. These analyses cover a wide range of fields, providing comprehensive data support for users.
+
+At the data processing layer, the Touch Space platform employs various technical means, including data extraction, data transformation, data loading, and data mining, to process and refine data for better support of user needs and decision-making.
+
+In summary, the Touch Space platform provides comprehensive data support for a variety of users through multi-level data collection, management, analysis, and application. Additionally, the platform actively integrates with external systems to achieve broader data applications and sharing.
+
+![](https://s2.loli.net/2023/10/14/JvFc2wxRVKqoYpk.png)
+
+2.4 Touch Space Platform Architecture
+
+The Touch Space platform is a multi-tiered system comprising four key components: Data Integration, Storage and Computation, Data Services, and Data Analysis.
+
+**Data Integration Component**
+The Data Integration component serves as the entry point for the entire platform. It is primarily handled by Flume, which collects data from various sources such as MySQL, MS SQL, ORACLE, etc., through Syslog and Canal using binlog, and then reports it to the Kafka message queue. This data undergoes two collection methods: incremental and full loading via Sqoop. Incremental collection ensures timely capture of changes, while Sqoop full loading periodically uploads data to the core data processing layer of the platform. These data are eventually sent to layers like Hive, Spark SQL, Presto, and Tensorflow, providing rich data resources for subsequent data processing and analysis.
+
+**Storage and Computation Component**
+The Storage and Computation component is the center for data storage and management. Its core task is to store data in the HDFS distributed file system through incremental and full loading methods. HDFS is divided into different tiers, including STAGE (primary data storage), ODS (raw data storage), EDS (integrated data storage), and DM (data warehouse layer). This component ensures the reliability, consistency, and security of data, forming a robust foundation for data analysis and mining.
+
+**Data Services Component**
+The Data Services component aims to provide efficient access and management of data and consists of two key constituents: Data Open Interfaces and Business Databases. Data Open Interfaces allow users to access platform data through APIs or other means, meeting the needs of various applications and services. Business Databases are crucial for supporting business operations and data queries, offering reliable data storage and query functionality.
+
+**Data Analysis Component**
+The Data Analysis component is the core of the platform and includes multiple modules like Data Ad-hoc Query, Multi-dimensional Data Analysis, Custom Data Reports, Data Management Dashboards, and Data Analysis Dashboards. These modules allow users to perform in-depth analysis and mining of the data stored on the platform, extracting valuable insights and information to support data-driven decision-making.
+
+Through the collaboration of these components, the Touch Space platform provides a comprehensive solution for data collection, storage, services, and analysis, catering to diverse business requirements and offering users a highly scalable and customizable data management and analysis environment.
+
+![](https://s2.loli.net/2023/10/14/zOtfrQZ8ju6RBCg.png)
+
+## 2.5 Touch Space Application Features
+
+Touch Space has introduced a unique comprehensive blockchain value management platform. What makes it unique is the fusion of traditional securities brokerage firms and blockchain brokers while incorporating insurance concepts and the form of DAO (Decentralized Autonomous Organization). This integration provides a novel way for corporate social financing and individual investors to engage in capital exchange and investment. The Touch Space platform is multifunctional and innovative, covering aspects like corporate financing, asset management, blockchain insurance, and diverse financing business. It signifies the advent of a new era in digital capital exchange.
+
+In the Touch Space ecosystem, users' identities are represented in the form of NFTs (Non-Fungible Tokens). This means that in the Touch Space ecosystem, regardless of the roles users play, they need to acquire a Touch Space NFT to become official users. In the early stages, NFTs will be distributed to users through Mint (creation).
 
 **NFT**
-Touch Space's NFTs are created using innovative technologies like SBT and ERC-6551. As a result, the NFTs produced can serve as proof of identity and function as wallets. These wallets are referred to as "Token Bound Accounts" (TBA), with control delegated to NFT holders, allowing them to initiate on-chain operations. This enables Touch Space users to conveniently use their "TBA wallets" to store earned tokens or other NFT assets.
+Touch Space NFTs employ advanced technology, combining SBT and ERC-6551, making the generated NFTs serve as both identity proof and a wallet. These wallets are called "Token Bound Accounts" (TBA), with control delegated to NFT holders. This enables NFT holders to use TBA for on-chain operations. This mechanism allows Touch Space users to easily store earned tokens or other NFT assets in a "TBA wallet."
 
-For example, as shown in the diagram below, you can store ETH or even other NFTs within Azuki's TBA. Additionally, as a "wallet," TBAs can also be used for interaction within dApps.
-![](https://s2.loli.net/2023/10/02/j6ZR2DN3uqMw9HQ.jpg)
-Through TBAs, Touch Space users can efficiently complete a series of on-chain actions in the scenarios.
+For instance, users can store ETH and other NFTs in the BTA of Azuki. TBA, acting as a "wallet," can be used for interaction with decentralized applications (dApps). 
+
+![](https://s2.loli.net/2023/10/14/VFSHoTwP73KyYxu.png)
+
+Through TBAs, Touch Space users can efficiently and conveniently perform various on-chain operations, enhancing user convenience in different scenarios.
 
 **Social**
-Social features are foundational for all aggregator-class application platforms. Touch Space embeds powerful social features into its application scenarios, even providing channel-type functions similar to DC. This ensures excellent privacy protection for group entrepreneurship and individual project scenarios. Additionally, future updates planned for the Social-Fi attribute on Touch Space can provide substantial returns to users who offer valuable insights in the community.
+Social functionality plays a pivotal role in aggregating application platforms. It is one of the fundamental features in the Touch Space application. In the Touch Space application scenario, robust social functionality has been embedded, including channel-based features similar to DC (Discord). This provides significant privacy and security for small group entrepreneurship and privacy in individual projects.
 
-**Task Plaza**
-In Touch Space's application scenarios, the Task Plaza is a vital scene for users to post tasks and self-claim tasks, catering to the needs of demand users, task publishers, organizations, and government departments. 
+The powerful social functionality is not just for interaction but also for providing a safe and private communication and collaboration platform. This is especially important for users who need to share sensitive information within projects. They can communicate and collaborate confidently in Touch Space without worrying about information leaks.
 
-**Publish task**
-Task publishers can post challenging issues as bounty tasks in the Task Plaza, requiring them to deposit a certain fee as security for the task reward on the platform. Once the bounty task is reviewed and approved by the platform, it becomes effective and is published. Bounty task publishers can also withdraw their published tasks. Users can flexibly complete their own needs, including forming startup teams and recruiting members during task publishing.
+Furthermore, we plan to introduce the Social-Fi feature in future Touch Space updates. This will enable users who actively participate in the community and provide valuable insights to receive corresponding rewards. This feature will incentivize users to engage more actively in social interactions and community building, collectively creating a more valuable social experience.
+
+**Task Plaza**
+Within the Touch Space application ecosystem, the Task Plaza holds a vital position and function. It serves as a key venue covering various user needs, task publishers, and task recipients, providing essential support and coordination for the entire ecosystem. The Task Plaza is not just a simple task list; it's a diverse platform designed to meet user and organizational requirements.
+
+Firstly, the Task Plaza displays tasks posted by individual users, providing a space for communication and collaboration. Users can explore the Task Plaza to find tasks that interest them or post their tasks to attract other users' participation. This interaction between users fosters cooperation and information sharing, enriching the task ecosystem.
+
+Secondly, the Task Plaza also serves as a platform for organizations and government agencies to post tasks. It provides an effective channel for public and private entities to meet a wide range of demands and resource allocation. Government agencies can post tasks related to citizens' lives, social affairs, and public services on the Task Plaza, thus better responding to citizens' needs. Simultaneously, businesses and organizations can post commercial tasks to efficiently allocate resources.
+
+**Publishing Tasks**
+In Touch Space, users have various ways to address challenging problems. One of these is to publish these problems as reward tasks on the Task Plaza. This process involves paying a certain fee as a guarantee for the reward amount, ensuring the task's attractiveness and feasibility. The platform reviews reward tasks, and once approved, the tasks are immediately published and become active. Additionally, users who publish tasks have the right to withdraw their tasks if necessary. Touch Space not only allows users to flexibly address their needs but also offers additional possibilities. Users can use the platform to post recruitment information, forming entrepreneurial teams for more extensive cooperation and innovation. This array of features makes Touch Space an ideal place for problem-solving and collaborative innovation.
 
 **Launchpad**
-When users publish relatively urgent tasks in the scenarios, they can pay a launch fee to prioritize their bounty tasks. This allows users seeking suitable tasks to see the task more quickly.
+In specific user scenarios, when users need to post tasks and want to quickly attract suitable participants from a list of reward tasks, we offer an efficient solution. Users can choose to pay a launch fee to give their posted tasks a top position in the reward task list, increasing visibility and response time among users looking for suitable tasks. This feature aims to help users efficiently manage and promote their task requirements, ensuring they can rapidly find suitable participants.
 
-**Task Receipt**
-Users can accept bounty tasks they are capable of completing to earn income. They can also invite friends to complete tasks as a team or match with teams for task completion. During this process, task progress will be displayed in real-time using a progress bar. After completing a task and when the task publisher confirms the task's results, users can claim the bounty amount that was set when the task was published. Additionally, task publishers can rate users who accept tasks, providing them with star ratings.
+**Accepting Tasks**
+Users can accept reward tasks in the Task Plaza that match their skills to receive corresponding economic rewards. Furthermore, they have various collaboration options, including inviting friends to form task teams or using the system's matching feature to find teammates for more efficient task completion. During task execution, task progress is displayed in real-time with a progress bar, allowing users to easily track task completion status.
 
-**User Credit Assessment**
-In the scenarios, both task publishers and task acceptors can rate each other. User credit levels will also upgrade based on other users' ratings, task acceptance, bounties, and platform contributions. Users with higher credit levels will have a wider range of tasks to accept and higher earnings. In addition, all interaction fees on the platform will be lower for users with higher credit levels, providing excellent growth opportunities for Web3 freelancers.
-![](https://s2.loli.net/2023/10/02/dOnRmbBCa2JsrV8.jpg)
+Once a task is completed and accepted, the user who posted the reward will make the payment. This means that users can earn rewards by successfully completing tasks. Additionally, users who post rewards have the opportunity to rate the users who accept the tasks, making it easier for other users to find reliable task partners. This rating system helps improve the overall quality of tasks and user credibility on the platform.
 
-**Project Publishing**
-In Touch Space scenarios, users can publish their project ideas on the platform and invite others to join them in co-creating entrepreneurial endeavors. This can help users save a significant portion of development costs, especially those who lack initial entrepreneurial funds, and quickly find team members who share the same ideas and aspirations.
+**User Credit Assessment**
+In this innovative scenario, both users posting rewards and those accepting rewards have the ability to rate and review each other. This rating system is not only an interactive tool but also a decisive factor in user credit ratings. User credit ratings will be upgraded based on several factors, including feedback from other users, the number of accepted tasks and rewards, and contributions within the platform.
 
-**User Project IDO**
-Users can publish IDO requests for projects they have completed individually or as a group. In Touch Space scenarios, there are DAO-based individual investment groups and VC organizations, making it possible for project creators to quickly find investors and investors to find suitable investment targets.
+As users' ratings gradually increase, they will be able to expand the scope of tasks, receive higher rewards, and enjoy lower transaction fees. This incentive mechanism not only motivates users but also offers a promising future for Web3 freelancers. High-rated users will gain access to more opportunities, achieve greater earnings, and contribute more actively to the platform's development.
 
-**AI (Artificial Intelligence)**
-With the industry's growing professionalism and automation, AI applications are ubiquitous in the blockchain industry. Therefore, Touch Space has integrated powerful AI models throughout all scenarios. AI will be used for product introductions and explanations, ensuring user convenience. Additionally, users can even use AI to train and improve their personal capabilities and complete tasks they couldn't handle on their own.
+![](https://s2.loli.net/2023/10/14/mJhuW4rHFKSi9Va.png)
 
-**Multi-Industry Technical Support**
-Our AI support system covers multiple industries, including but not limited to finance, healthcare, manufacturing, education, and retail. Whether it's large enterprises or startups, we can provide customized AI solutions to meet the unique needs of each industry.
+**Project Posting**
+Within the Touch Space platform's ecosystem, users have the ability to present their creative project concepts to the public plaza, inviting other users to actively collaborate and achieve common entrepreneurial goals. This feature not only provides practical financial savings for users with limited initial startup funds but also accelerates their search for like-minded team members.
 
-**Customized AI Solutions**
-Understanding that every business and organization has unique needs, we offer tailored AI solutions. Through the flexibility of the CHATGPT model, we can customize the most suitable AI applications based on a client's specific business situation and goals.
+By sharing project ideas on the Touch Space platform, users can validate their project concepts within a community with a shared vision and aspirations. This means users no longer have to bear the heavy burden of project development costs alone; they can harness the power of other users who share a common interest to advance the project. This collaborative approach not only increases the chances of project success but can significantly reduce the initial capital needed for startups.
 
-**Information Exchange**
-Touch Space collects the latest news and information through real-time data collection and publishes it on the news plaza. This allows users to find the most up-to-date industry information in the news plaza, where they can comment and share their thoughts and insights.
+Furthermore, the plaza feature of the Touch Space platform helps users quickly connect with potential team members who share similar interests and visions. This social interaction enables users to build a strong entrepreneurial team more rapidly, facilitating more effective project implementation.
 
-**KOL (Key Opinion Leader) Presence**
-Touch Space will feature top-tier KOLs from various industries in its scenarios. This enables users to find recent updates from KOLs they follow and engage in direct communication with them without needing to switch between applications. Additionally, Touch Space encourages users to engage in live broadcasts within their spaces to collectively build Touch Space.
+**User Project IDO**
+Users can utilize the Touch Space platform to post their individual or team-completed tasks, whether for IDO (Initial DEX Offering) requirements or VC (Venture Capital) investment needs. Within the Touch Space ecosystem, there are already many DAO (Decentralized Autonomous Organization) individual investors and VC institutions. The presence of this ecosystem allows project creators to quickly find potential investors while enabling investors to identify suitable investment targets. This demand posting and investment matching process on the platform helps expedite project financing and investment processes, providing an efficient means of communication and interaction between innovative projects and capital.
 
-**Corporate Social Financing**
-We assist various types of enterprises in achieving social financing, providing opportunities for companies that cannot engage in traditional securities financing. Through the platform's roadshows and auxiliary issuance functions, enterprises can attract investors to participate in projects and drive business development.
+**AI (Artificial Intelligence)**
+As the blockchain industry continues to evolve, specialization and automation have become important trends. The application of AI technology is becoming increasingly prevalent in this field. Touch Space actively responds to this trend by introducing highly intelligent AI models into its all-encompassing products to achieve a more comprehensive user experience and service.
 
-**Diversified Financing Business in DAO Organization Form**
-We have built an entirely new web3-style capital platform in the form of DAO organizations. Investors can participate in diversified financing businesses, explore broader investment opportunities, and facilitate efficient capital flow and exchange. 
+AI models have been embedded into various scenarios within Touch Space, and they are used not only for product introductions and explanations but also to provide user convenience and enhance personal capabilities. In terms of product introductions, AI models can interact with users in a smarter and more interactive manner, providing them with deeper understanding and information, thus enhancing the user experience.
 
-**Coin Value Operation and Management Services**
-We provide professional coin value operation and management services, offering delegated financial services for institutions and individuals. Investors can entrust us with the management of digital assets and use the platform's professional team and tools for intelligent investments to increase asset value.
+AI technology also contributes to personal skill enhancement. Users can engage in personalized training and learning through AI systems to enhance their expertise and skills in the blockchain field. AI also assists in task execution and can even help users complete tasks that might have been beyond their original capabilities.
 
-## 2.4 Four Key Unifications
-Touch Space's unique operational approach successfully addresses the following four key issues, meeting the core needs of digital nomads and businesses:
+**Multi-Industry Technical Support**
+Our AI support system covers a wide range of industry sectors, including but not limited to finance, healthcare, manufacturing, education, and retail. Whether our clients are large enterprises or startups, we offer highly customized AI solutions to meet the unique needs of various industries. Our professional team has extensive experience in understanding the challenges and opportunities within each industry, enabling us to provide optimized AI solutions to enhance efficiency, reduce costs, and drive innovation. Regardless of your business domain, we are committed to providing outstanding AI support to help you succeed in competitive markets.
 
-1. Demand Point: Blockchain nomads desire highly selective and flexible income work, while businesses, institutions, or individuals require a large number of bounty tasks. Touch Space precisely meets these demands, constructing a mutually beneficial ecosystem, providing abundant job opportunities, and services for both digital nomads and demand providers.
+**Customized AI Solutions**
+We deeply understand the unique requirements of different businesses and organizations in AI applications. Therefore, we focus on providing highly customized AI solutions. Leveraging the flexibility and versatility of the CHATGPT model, we can precisely tailor AI applications to meet our clients' specific business contexts and goals.
 
-2. Resistance Point: Traditional work models come with various concerns, and both parties need to address trust and security issues. Touch Space's operating model effectively addresses these key concerns through blockchain technology, offering a more trustworthy and secure work environment for digital nomads and demand providers, reducing their apprehensions.
+Our methodology emphasizes personalization. By gaining in-depth insights into our clients' business processes, data assets, and objectives, we can precisely configure CHATGPT to achieve the desired functionality and benefits. This includes various application areas such as natural language processing, intelligent customer service, text generation, and automated decision-making to meet the specific needs of our clients.
 
-3. Pain Point: Touch Space not only addresses the lack of security in finding work for blockchain nomads but also tackles the issue of businesses needing to maintain teams at a high cost. Through the platform, digital nomads gain stable income opportunities, and businesses can efficiently meet project requirements without the need for long-term employee hiring, reducing costs.
+Whether you are looking to improve customer experience, optimize business processes, enhance automated decision-making capabilities, or implement other AI applications, our customized AI solutions will ensure your expectations are met, delivering exceptional performance and benefits. We provide intelligent solutions to address your business challenges and drive the growth of your organization.
 
-4. Benefit Point: As an intermediary, Touch Space provides a convenient, fast, and secure channel for benefit exchange between parties A and B. This nature ensures that all participants on the platform benefit from a win-win situation. Whether digital nomads or businesses, both can find more opportunities and value in this ecosystem.
+**Information Exchange**
+Touch Space actively tracks and aggregates the latest news information through real-time data collection mechanisms, and subsequently delivers it to our news plaza. This initiative aims to provide our users with the most valuable news updates in the industry. In the news plaza, users can easily browse the latest industry trends and developments, deepening their understanding of cutting-edge information in the field.
 
-In summary, Touch Space's operational approach is an innovative solution that addresses the core needs of digital nomads and businesses, breaking the limitations of traditional work models. It creates a fairer, more efficient, and secure work environment, providing a stable source of income for digital nomads and flexible project support for businesses, resulting in mutual benefits. 
+Furthermore, Touch Space provides users with unique interactive opportunities. In the news plaza, users have the right to express their comments, opinions, and insights on the news content. This two-way interaction mode encourages users to actively participate, promoting knowledge sharing and discussions within the industry. This not only helps users better understand news reports but also encourages them to share their experiences and insights with the community, collectively driving the industry's development.
 
-Our vision is to become a leading comprehensive blockchain value management platform, providing a full range of digital capital exchange and investment services for enterprises and individual investors. We integrate traditional securities businesses with blockchain technology, innovatively introduce concepts of insurance and DAO organizations, and bring users a safer, more flexible, and diversified investment selection. Join us in opening a new era of digital capital exchange!
+**KOL Integration**
+Within the Touch Space ecosystem, we are pleased to announce the integration of industry-leading Key Opinion Leaders (KOLs) to provide users with a seamless interactive experience. This initiative allows users to easily access the latest updates from the KOLs they follow, enabling direct interaction and communication without the need to switch between applications.
 
-# 3. Touch Space Economic Model
+Touch Space is committed to creating a highly interactive social platform, providing users with broader channels for interaction. We encourage users to actively participate in Space live communication, contributing to the prosperity of the Touch Space community.
 
-## 3.1 Token Economic Model
+This initiative is designed to enhance the user experience, allowing them to interact more closely with the KOLs they follow while providing KOLs with broader channels for outreach. We look forward to witnessing the thriving community of Touch Space and will continue to work on providing more exciting interactive opportunities for users and KOLs.
 
-### 3.1.1 Platform Token: SPX
+**Enterprise Social Financing**
+We provide assistance to a wide range of businesses, especially those unable to raise funds through traditional securities offerings, in achieving social financing by offering opportunities for digital asset issuance. Leveraging our platform's features such as roadshows and token issuance support, businesses can attract investors to actively participate in their projects, thereby promoting sustainable growth.
 
-In order to drive the rapid development of the Touch Space platform, we have introduced the token SPX and formulated the incentive mechanism for the TS community. SPX serves as the cryptocurrency issued by Touch Space and also plays the role of a governance token across the entire network. It has multiple functions and roles within the platform.
+On our platform, businesses can introduce their projects to potential investors through carefully planned roadshow events, showcasing their business models and future growth potential. In addition, we offer digital asset issuance services to create and manage tokens, enabling businesses to raise funds and trade on the market. This not only provides diverse financing channels for businesses but also increases exposure and visibility, helping establish a broader investor base to advance strategic goals.
 
-**Platform Governance**
-SPX provides voting rights and participation rights for the decision-making and governance of the Touch Space community. Users holding SPX can participate in significant platform decisions, ensuring that the community's development aligns with the expectations of stakeholders.
+**Diverse Financing Business Models in DAO Form**
+We adopt a Decentralized Autonomous Organization (DAO) model to build a new Web3-style capital platform, aiming to provide investors with a broader range of financing business participation opportunities and promote efficient capital circulation and interaction. This platform will create an open, transparent, and secure environment for investors to better meet various investment needs and strategies.
 
-**Gas Consumption**
-SPX is also used for gas consumption generated during interactions between users. This means that when users perform actions on the platform, they need to pay a certain amount of SPX as gas fees to maintain the platform's operation and security.
+On our DAO capital platform, investors can engage in diverse financing business through smart contracts and decentralized applications (DApps), including but not limited to equity financing, debt financing, and tokenized asset investments. This means they can diversify their investments across different asset categories and projects, reducing risks, and finding more investment opportunities to maximize capital appreciation.
 
-**Incentive Mechanism**
-SPX is further utilized to incentivize and reward users who contribute to the platform. This reward mechanism encourages developers, creators, and other community members to actively engage in the ecosystem of Touch Space, promoting the flow and sharing of value.
+Our DAO platform will not only be a financing platform but also an open community, providing investors with decision-making and governance rights to actively participate in platform operations and development. Additionally, smart contracts on the platform will ensure efficient capital liquidity, promote transparent and secure transactions.
 
-In summary, SPX plays a critical role in driving the development of the Touch Space platform and the prosperity of its ecosystem. It strengthens platform governance and community participation while ensuring reasonable allocation of value among users. Through this comprehensive incentive mechanism, we are committed to building an open, innovative, and thriving digital space.
+**Token Value Operation and Management Services**
+We focus on providing excellent digital asset value operation and management solutions, offering highly trusted delegated asset management services to institutional and individual clients. This service model allows investors to entrust their digital assets to us, making full use of our professional team and tools on the platform for intelligent investments to enhance asset appreciation and optimal financial management.
 
-### 3.1.2 SPX Issuance Plan
+Our professional team has extensive experience in the digital asset field, enabling us to tailor personalized investment strategies to meet clients' unique needs. This includes diversified digital asset portfolio management, risk management, and market analysis services. We offer clients an all-in-one digital asset management solution to ensure their investments achieve the best risk-return balance.
 
-- Token Name: SPX
-- SPX Token Contract:
-- Sale Price: $0.01
-- Total Token Supply: 21 million
-- Token Distribution as shown in the chart:
-![](https://s2.loli.net/2023/10/02/qeNmzTJc7aVg8Af.jpg)
+Investors can entrust their digital assets to our platform, benefiting not only from our professional asset management but also from a highly secure and transparent management environment. Our platform provides advanced risk control tools and real-time market data analysis to ensure clients' assets are in the best market position and ready for appropriate adjustments to cope with market fluctuations.
 
-## 3.2 Touch Space NFT
+##2.4 Four Points of Integration
 
-### 3.2.1 Platform NFT
+Touch Space, with its unique operational model, successfully addresses four key issues, meeting the core needs of digital freelancers and enterprises:
 
-On the Touch Space platform, the way all users are presented is in the form of NFTs. This means that in the scenarios of Touch Space, regardless of the role a user plays, they must first obtain or purchase a Touch Space NFT to become a genuine user of Touch Space. In the early stages, NFTs will be distributed to users through Mint.
+1. **Demand Points**
+   
+   Blockchain freelancers seek highly personalized and autonomous income opportunities. Simultaneously, businesses, organizations, and individuals require a variety of task-based services. Touch Space expertly caters to these diverse demands, establishing a mutually beneficial ecosystem that offers a range of career opportunities and professional services to digital freelancers and clients.
+   
+   In the Touch Space ecosystem, digital freelancers can find highly personalized job opportunities based on their skills and areas of interest. These opportunities not only provide flexible work hours and locations but also enable freelancers to engage in a variety of task-based services, thus offering more autonomy and choice.
+   
+   At the same time, businesses, organizations, or individual clients can easily find professional talent to meet their specific needs through Touch Space. Whether it's developing smart contracts, conducting market research, blockchain development, or other tasks, Touch Space provides a wide range of service options to ensure clients can find the most suitable professionals for their projects.
+   
+   This ecosystem achieves transparency and traceability through blockchain technology, ensuring the security and reliability of transactions. Smart contracts and decentralized governance mechanisms provide additional trust guarantees for participants, further enhancing the sustainability and stability of Touch Space.
 
-### 3.2.2 NFT Sale Logic
-The sale logic for Touch Space NFTs is based on the user's credit system, value representation, skill level, and personal basic information. Touch Space's NFTs are created using innovative technologies like SBT and ERC-6551, making these NFTs a proof of identity and a wallet.
+2. **Resistance Points**
 
-**Types of NFTs:**
-- Personal Basics (Obtained upon registration)
-- Professional Performance (Acquired skills)
-- Business Identity (Task publishers)
+   Traditional work models are fraught with complex issues, with trust and security being two of the most prominent challenges. The operational model of Touch Space employs blockchain technology to effectively address these critical issues, providing a more reliable and secure work ecosystem for digital freelancers and clients, significantly reducing their concerns.
+   
+   Traditional work models often encounter trust issues between digital freelancers and clients. Freelancers may be concerned about not receiving payment on time or in full after completing work, while clients may worry about the reliability of a freelancer's professionalism and commitment. Touch Space utilizes the immutability and transparency of blockchain technology to establish verifiable smart contracts, ensuring the execution of contract terms and the security of funds. This means that digital freelancers can take on work with greater confidence, while clients can entrust tasks more securely.
 
-**Sale Quantity:**
-- No upper limit
+   Traditional work models are also frequently plagued by security issues, including data leaks and unauthorized access. Touch Space's blockchain technology not only provides a higher level of data protection but also reduces the risks associated with intermediaries through decentralized data storage. This improved protection for sensitive information and data reduces the likelihood of malicious activities and unauthorized access.
 
-**Early Stage: **
-1000 NFTs will be sold through Ferr Mint, with opportunities to earn airdrop tokens through invitation-based tasks, with a maximum of 5 invitation slots.
+3. **Pain Points**
 
-** Later Stage: **
-All NFTs will be created through invitation-based Ferr Mint.
+   The Touch Space platform addresses the uncertainties faced by blockchain freelancers when finding work and the high cost of maintaining teams for enterprises. It creates a win-win situation for both parties.
 
-**NFT Minting Method:**
-- ERC-6551, SBT
+   For blockchain freelancers, Touch Space provides a stable income opportunity. In the past, blockchain freelancers might face extended periods of unemployment before finding their next project, lacking economic security. Through Touch Space, they can accept projects on the platform and access continuous job opportunities. This ongoing work stream allows them to stabilize their income, alleviating the pressure of employment uncertainty.
 
-## 4. Touch Space Ecosystem Layout
+   For businesses, Touch Space offers an efficient way to meet project needs without the need for long-term employee hires. Traditionally, companies have to employ professional developers or teams at considerable costs, particularly when extended maintenance is required after a project is completed. Touch Space enables businesses to hire the right blockchain professionals as needed, flexibly adjusting the team's size according to project scale and requirements. This not only reduces costs but also increases business flexibility and responsiveness.
 
-## 4.1 TS BANK Exclusive Bank Card
+4. **Benefit Points**
 
-The TS BANK Exclusive Bank Card represents the ultimate choice for managing digital currencies. It seamlessly combines security, convenience, and global recognition to offer users an unparalleled experience in digital currency management, without the need for cumbersome exchanges or other third-party service providers.
+   Touch Space is not just an intermediary; it serves as a bridge, providing a seamless channel for transactions between parties. With efficiency, speed, and security as its guiding principles, it ensures that participants in the digital economy can achieve their respective interests in a mutually beneficial environment. This unique platform nature creates endless possibilities between digital gamers and enterprises.
 
-**Secure and Convenient Digital Currency Storage and Handling**
-The TS BANK Exclusive Bank Card serves as the optimal safeguard for users' digital assets. Compared to traditional digital currency storage methods, it offers enhanced security. Users' digital currency assets receive comprehensive protection, reducing potential risks. Simultaneously, the card prioritizes user convenience. Through its user-friendly mobile application, users can effortlessly manage their digital assets anytime, anywhere, without expending additional time and effort. This fusion of security and convenience sets the TS BANK Exclusive Bank Card apart in the market, providing users with an unparalleled digital currency management experience.
+   For digital freelancers, Touch Space offers a stage full of opportunities. They can engage in various digital economic activities through the platform, including not only games but also virtual asset trading, showcasing and selling digital creations, and more. This provides them with diversified sources of income and development paths. Furthermore, the security and convenience of Touch Space provide an environment for them to engage in gaming and transactions worry-free, ensuring the protection of their digital assets.
 
-**Global Recognition and Seamless Use**
-The TS BANK Exclusive Bank Card enjoys widespread recognition worldwide. This means users can easily use cryptocurrencies anywhere globally without the hassle of searching for specific merchants that accept digital currency payments. The benefit of this global recognition is that users can have more freedom in deciding how to use their digital assets. Whether it's for travel, shopping, or cross-border transactions, the TS BANK Exclusive Bank Card offers a seamless way to handle cryptocurrencies, providing users with unprecedented flexibility.
+   For businesses, Touch Space is a vast market filled with potential clients and partners. By interacting with the digital gaming ecosystem, businesses can promote their products and services, attract new user groups, and establish long-term collaborations with digital freelancers. This not only expands their market share but also provides additional revenue opportunities.
 
-**T-PAY: One-Stop Management for Digital and Fiat Currencies**
-The TS BANK Exclusive Bank Card not only offers outstanding management of digital currencies but also seamlessly integrates users' digital assets with fiat currencies. This integration provides an extremely convenient way for users to manage their cryptocurrencies and fiat currencies on the T-PAY platform. This platform is highly intuitive, allowing users to view essential information such as balances and transaction histories for both digital and fiat currencies on an integrated interface. Additionally, users can easily access the DeFi market and participate in various financial activities, diversifying their digital asset investments. The combination of the TS BANK Exclusive Bank Card and the T-PAY platform makes the management of digital and fiat currencies more efficient and convenient than ever before. The launch of the TS BANK Exclusive Bank Card signifies a new era in digital currency management, safeguarding users' digital assets and empowering them with greater control over their wealth.
+   In summary, Touch Space's operational model is an innovative solution that meets the core needs of digital freelancers and businesses. It breaks the limitations of traditional work models, creating a fairer, more efficient, and secure work environment. The platform provides a stable source of income for digital freelancers and offers flexible project support for businesses, enabling both parties to benefit and achieve a win-win outcome.
 
-## 4.2 TS-PAY: Hyper-Automated Wallet
+   Our vision is to become a leading comprehensive blockchain value management platform, offering a full range of digital capital exchange and investment services to businesses and individual investors. We integrate traditional securities business with blockchain technology, introducing innovative concepts such as insurance and DAO organizational forms to provide users with safer, more flexible, and diversified investment options. Join us in ushering in a new era of digital capital exchange!
 
-Within the Touch Space ecosystem, TS-PAY, the hyper-automated wallet, is undoubtedly one of the most critical components. It is a system based on Robotic Process Automation (RPA) and blockchain technology, designed to provide a safer and more efficient way to manage digital assets.
+# 3. Touch Space Economic Model
 
+## 3.1 Token Economic Model
 
-The core of TS-PAY lies in smart contracts. These smart contracts run on the blockchain in a fully transparent and tamper-proof manner, thanks to pre-coded rules and conditions. Users can set various triggering conditions within TS-PAY smart contracts, including time, amounts, and recipients. Once these rules are established, smart contracts automatically execute when specific conditions are met, ensuring highly reliable and secure transactions.
-![](https://s2.loli.net/2023/10/02/vlgF51Uc34A2ZH9.jpg)
+### 3.11 Platform Token: SPX
 
-The emergence of TS-PAY offers a novel solution for the secure storage of digital assets. Traditional digital wallets often rely on private keys, exposing users to risks in case of key loss or hacker intrusion. However, with the security and rule pre-settings of smart contracts in TS-PAY, the security of digital asset storage is greatly enhanced. Users no longer need to worry about losing their private keys or falling victim to hacking attacks, as they can rely on TS-PAY's smart contracts to protect their digital wealth.
+To facilitate the rapid development of the Touch Space platform, we have introduced the SPX token and devised the incentive mechanism for the TS community. SPX, as the cryptocurrency issued by Touch Space, not only serves as a form of currency but also plays a role as a governance token, providing multiple functions and roles within the platform.
 
-TS-PAY also enables users to interact with decentralized applications (DApps). This means users can easily participate in the digital asset ecosystem, including DeFi and NFT markets, without being confined to traditional centralized exchanges. Furthermore, TS-PAY offers a unique feature allowing users to set up transaction insurance mechanisms, enabling the quantification and management of personal asset risks. This provides users with a more flexible asset management approach, helping them better withstand market fluctuations.
+**Platform Governance**
+SPX provides voting rights and participation in the governance of the Touch Space community. Users holding SPX can actively participate in significant decisions, ensuring that the direction of community development aligns with the expectations of the wider stakeholder community. This governance model enhances community autonomy and transparency, providing greater voice and decision-making power to community members.
 
-## 4.3 TSM: Blockchain Information Platform
+**Gas Fees**
+SPX is also used for covering the Gas fees incurred in user interactions. This means that users need to pay a certain amount of SPX when performing operations on the Touch Space platform to maintain the platform's operation and security. Through this mechanism, we ensure the platform's efficiency and reliability, while also encouraging users to use resources judiciously for the sustainable development of the platform.
 
-TSM (Universal Information Platform) is a revolutionary project based on blockchain technology, aiming to redefine the way information is disseminated and value is distributed. Its vision is to connect people and information, delivering high-quality and diverse information to users efficiently and accurately, thus helping them gain a more comprehensive understanding of the world.
+**Incentive Mechanism**
+SPX is also used to incentivize and reward users who contribute to the platform. This reward mechanism encourages developers, creators, and other community members to actively participate in the Touch Space ecosystem, promoting the flow and sharing of value. By rewarding behaviors that add value to the platform, we promote the prosperity and sustainable growth of the ecosystem.
 
-What sets TSM apart is its integration of various cutting-edge technologies, including decentralized blockchain technology, content value algorithms, traffic value algorithms, big data analytics, and artificial intelligence. These technologies work together to turn the value of content into measurable and tradable assets. This not only benefits content creators, disseminators, and consumers in receiving fair returns but also provides advertisers with more accurate marketing opportunities to attract high-value users at a lower cost, ultimately creating a complete value ecosystem.
+In summary, SPX plays a crucial role in driving the development of the Touch Space platform and the prosperity of the ecosystem. It enhances platform governance and community participation while ensuring fair distribution of interactions and value between users. Through this comprehensive incentive mechanism, we are committed to building an open, innovative, and thriving digital space, providing more opportunities and value to the broader community.
 
-Within TSM's global content ecosystem, different participants play critical roles. Content producers are contributors who upload information; their contributions do not directly generate revenue but are rewarded with tokens through likes, comments, shares, and other interactions from content consumers. This model encourages creators to produce more valuable content and motivates users to actively engage.
+### 3.12 SPX Token Distribution Plan
 
-Content disseminators also play essential roles in the ecosystem. They participate in content dissemination and value assessment through activities such as browsing, commenting, liking, and sharing. Sharing content on social media platforms also earns token rewards, incentivizing organic content distribution.
+- Token Name: SPX
+- SPX Token Contract
+- Initial Sale Price: $0.01
+- Total Token Supply: 21 million
 
-Advertisers can place ads on the TSM platform, using tokens as a means of payment. This not only provides advertisers with a cost-effective way to advertise but also helps users encounter more relevant and engaging ad content.
+The token distribution is as shown in the figure.
+![](https://s2.loli.net/2023/10/14/COkJEYRwBIi8vhz.png)
 
-TSM's ecosystem also includes community-building participants, such as community promotion ambassadors and witness nodes. They contribute to the platform's stable operation and community development and have the opportunity to receive corresponding rewards.
+## 3.2 Touch Space NFT
 
-In summary, TSM is a comprehensive information platform that integrates blockchain, algorithms, big data, and artificial intelligence technologies. It brings revolutionary changes to the production, dissemination, consumption, and value distribution of information. Through innovative incentive mechanisms and diverse participant roles, TSM aims to build a fairer, more efficient, and more engaging information world.
+### 3.2.1 Platform NFT
 
-## 4.4 Web3 Nomadic Community
+All user representations on the Touch Space platform are in the form of NFTs. This means that in the context of Touch Space, regardless of the role a user is playing, they need to obtain or mint a Touch Space NFT to become an actual user of Touch Space. In the early stages, NFTs will be distributed to users through minting.
 
-The Web3 Nomadic Community is an offline community built on the unique features of the Touch Space platform. Its vision is to usher in a new era of social interaction through the power of the digital economy, emphasizing the core values of collaboration among individuals. At the heart of this social revolution is the Touch Space-based digital identity verification application, which completely transforms the presentation of personal information, encompassing identity, interests, background, and experiences, among other multidimensional aspects. This innovative initiative disrupts the fragmented, scattered, and incomplete data storage methods of traditional society while abandoning rigid, homogeneous, and impersonal information. This not only significantly lowers the barriers for people to understand and connect with each other but also substantially reduces communication costs and friction.
+## 3.2.2 NFT Sale Logic 
 
-The successful establishment of the Web3 Nomadic Community relies on key features embedded within the Touch Space platform: social functions, community incentive mechanisms, and the presence of Key Opinion Leaders (KOLs). These elements work together, enabling users to quickly find like-minded partners without the risk of missing valuable opportunities as in the past. Additionally, various decentralized autonomous organizations (DAOs) are beginning to explore collaboration, where community members can collaborate collectively and create value, much like traditional enterprises and organizations. This collaborative model emphasizes the power and creativity of communities, opening up entirely new possibilities for social interaction.
-![](https://s2.loli.net/2023/10/02/qC2vcDEsAVRziyW.jpg)
+The sale logic for Touch Space NFTs is based on the user's credit system, value representation, capability value, and personal basic information.
 
-The Web3 Nomadic Community is an innovative community that brings a revolutionary social experience to Touch Space platform users. It not only redefines social interaction but also demonstrates the power of the digital economy, offering individuals and communities more opportunities and benefits. The impact of this social revolution will continue to be profound, fundamentally changing the way we view social interaction and collaboration.
+**Value Representation:** The value of Touch Space NFTs is determined by various factors, such as their artistic quality, rarity, and historical prices. Each NFT is assessed and assigned a unique value, reflecting its position and attractiveness in the NFT market. This helps ensure that NFT prices reflect their actual value, maintaining market stability.
 
-## 5. Touch Space Core Team
+**Capability Value:** Touch Space NFTs also take into account the user's capability value, which includes the user's activity level, contribution, and technical skills within the NFT ecosystem. Users with high capability values may receive more creative opportunities or special privileges, encouraging increased participation and contribution.
 
-To ensure the smooth operation of the Touch Space platform, the primary investors and founding core team place significant emphasis on talent with expertise in industries, blockchain, encryption technology, internet management, and related areas. They constitute the core productive elements of the company.
+**Personal Basic Information:** To ensure the legality and security of transactions, Touch Space NFTs require users to provide detailed personal basic information, including identity verification and contact information. This helps prevent money laundering and illegal activities while protecting user privacy.
 
-CEO: Christian
-Ph.D. from Stanford University in the USA, with 20 years of research and management experience, formerly a senior software engineer at Google Inc.
+Touch Space NFTs use the innovative ERC-6551 protocol, allowing each NFT to have a unique digital identity with SBT attributes. This means that each NFT can be used as a tool for user identity verification, enhancing digital identity security.
 
-CTO: Daniel
-Former senior executive at Microsoft with over 20 years of experience in blockchain and cryptographic technologies, early investor in blockchain projects, with years of investment experience.
+Apart from serving as identity proof, Touch Space NFTs can also function as digital wallets. Users can store digital assets, tokens, and other cryptocurrencies within their NFT, providing a secure, decentralized digital asset management solution. This makes NFTs not only art pieces but also practical digital asset management tools.
 
-COO: JIKE
-Dedicated to various fields in the Internet technology sector, marketing, and sales, a member of the UAE Blockchain Research Institute, a member of the R3 Blockchain Consortium.
+The sale process of Touch Space NFTs depends on the establishment of the user credit system. Each user's credit score is based on aspects such as their past transaction history, social involvement, and reliability to determine their reputation level in the NFT market. This credit system helps reduce fraud and illegal operations, increasing market transparency and stability.
 
-Chief Technical Advisor: Johnson
-Master's in Computer Information Science and Cryptography from McGill University in Canada. Rich experience in blockchain development and project management, a renowned cybersecurity expert.
+NFT Categories**
+- Personal Basic (Granted upon registration)
+- Professional Performance (Skills acquired)
+- Business Logo (Issuing party)
 
-CFO: Chris
-Served as a senior executive in leading American companies, a member of the Risk Management Committee, specializing in investor relations, financial oversight, and financial consulting.
+**Sale Quantity**
+- No limit
 
-## 6.Development
+**Early:** 1000 NFTs available through minting for users participating in invite-only tasks with the opportunity to earn airdrop tokens (up to 5 invite spots).
 
-**2023 S2**
-- Business Infrastructure: Comprehensive construction of Touch Space's business infrastructure to ensure platform stability and security.
-- Application Solutions: Completion of key development work for the Digital Nomad application solution, laying a solid foundation for subsequent product design and development.
+**Later:** All through invite-only Ferr Mint.
 
-**2023 S3**
-- Product Design: Initiation of product design work for Touch Space, ensuring user-friendliness and feature completeness.
-- Development Timeline: Formulation of a detailed product development timeline to ensure timely completion of each phase of work.
+NFT Minting Method: RC-6551 & SBT
 
-**2023 S4**
-- Testing Phase: Touch Space enters the testing phase of version 1.0, conducting comprehensive functionality and performance tests.
-- NFT Design and Release: Collaboration with renowned design agencies to design and release the Genesis series of NFTs.
-- Digital Token Issuance: Official issuance of the platform's token, SPX, to provide financial support for subsequent ecosystem development and operations.
+# 4. Touch Space Ecosystem Layout
 
-**2024 S1**
-- Official Launch: The Touch Space platform officially launches, providing a brand-new working and social experience for digital nomads.
-- Brand Building: Initiation of global brand-building activities to increase the visibility and influence of Touch Space.
-- Institutional Connections: Engagement with high-quality institutions worldwide to offer platform users more work and collaboration opportunities.
-- Community Activities: Organization of various community activities to enhance interaction and communication with users, continually improving platform features and services.
-- KOL Recruitment: Official commencement of KOL whitelist recruitment activities to attract more influential figures to join the platform.
+## 4.1 TS BANK Exclusive Bank Card
 
-**2024 S2-S4**
-- Ecosystem Development: Gradual enrichment of Touch Space's ecosystem, introducing more application scenarios and functional modules.
-- Globalization of DAO: Comprehensive realization of global DAO operations, strengthening cooperation with global users and partners.
-- Ecosystem Enhancement: Continuous enhancement of the platform's ecosystem to provide users with more comprehensive and rich services.
+The TS BANK exclusive bank card represents the ultimate choice for managing digital currencies. It seamlessly combines security, convenience, and global recognition, providing users with an unprecedented digital currency management experience. It allows users to manage and use cryptocurrencies securely and conveniently without relying on cumbersome exchanges or other third-party service providers.
 
-## 7. Disclaimer
+**Secure and Convenient Digital Currency Storage and Handling**
 
-You acknowledge and agree that there are various risks associated with the purchase/holding of SPX and the use of SPX during the following:
+The TS BANK exclusive bank card serves as the best storage solution for users' digital assets. Compared to traditional digital currency storage methods, the TS BANK exclusive bank card offers enhanced security for users' digital currency assets, reducing potential risks. Simultaneously, it prioritizes user convenience. Through its user-friendly mobile application, users can effortlessly manage their digital assets anytime and anywhere, without investing additional time and effort. This fusion of security and convenience makes the TS BANK exclusive bank card stand out in the market, offering users an unparalleled digital currency management experience.
 
-1. Jurisdiction and Regulatory Action Risk:
+**Global Recognition and Barrier-Free Use**
 
-In many jurisdictions, the legal and regulatory policies related to SPX and other blockchain technology organizations are unclear or not yet established. The timing, nature, or impact of regulatory actions or the introduction of new regulations cannot be predicted. Such regulatory actions may have various effects on SPX or the Touch Space ecosystem. If regulatory actions or changes in laws or regulations render its operation illegal within such jurisdictions or make it difficult to conduct business activities under necessary regulatory permits, the Foundation (or its affiliates) may cease operations within that jurisdiction. Based on extensive consultations with numerous legal advisors and ongoing analysis of the development and legal architecture of the Token, the Foundation approaches SPX production with caution. As a result, for public trading, the Foundation needs to adjust its strategies regularly to mitigate legal risks.
+The TS BANK exclusive bank card enjoys widespread recognition worldwide, enabling users to use cryptocurrencies easily anywhere in the world without the need to search for specific merchants accepting digital currency payments. The benefit of global recognition is that users can more freely decide how to utilize their digital assets. Whether it's for traveling, shopping, or conducting cross-border transactions, the TS BANK exclusive bank card offers an accessible way to handle cryptocurrencies, providing users with unprecedented flexibility.
 
-2. Market Competition Risk:
+**T-PAY: All-in-One Management of Digital and Fiat Currencies**
 
-There is a possibility that an alternative network technology emerges, utilizing similar or identical code and protocols to build similar infrastructure as SPX or the Touch Space ecosystem. Touch Space ecosystem may need to compete with these alternative technologies, potentially impacting the SPX business.
+The TS BANK exclusive bank card not only offers excellent management of digital currencies but also integrates users' digital assets with fiat currencies. This integration provides a remarkably convenient way for users to manage their cryptocurrencies and fiat currencies on the T-PAY platform. This platform is highly intuitive, allowing users to view their digital currency and fiat currency balances, transaction history, and other essential information within an integrated interface. Additionally, users can easily access the DeFi market and participate in various financial activities, thus diversifying their digital asset investments. The combination of the TS BANK exclusive bank card and the T-PAY platform makes the management of digital and fiat currencies exceptionally efficient and convenient.
 
-3. Team Member Departure Risk:
+The launch of the TS BANK exclusive bank card marks a new era in digital currency management, safeguarding users' digital assets and giving them more freedom to control their wealth.
 
-The development of the Touch Space ecosystem relies on the continued cooperation of the existing technical team and expert advisors, who possess extensive knowledge and experience in their respective fields. The departure of any member could potentially affect the Touch Space ecosystem or its future development.
+![](https://s2.loli.net/2023/10/14/M4QvDZA5BVyKeOY.png)
+![](https://s2.loli.net/2023/10/14/NKluh4sftqGTRep.png)
 
-4. Development Failure Risk:
+## 4.2 TS-PAY Super-Automated Wallet
 
-For various reasons, there is a risk that the development of the Touch Space ecosystem may not proceed as planned. This includes, but is not limited to, potential price declines of a particular digital asset or cryptocurrency, unforeseen technical difficulties, and shortages of funds required for platform operation and development.
+In the Touch Space ecosystem, TS-PAY super-automated wallet is undeniably one of the most critical components. It's a system based on RPA (Robotic Process Automation) and blockchain technology, designed to offer a more secure and efficient means of managing digital assets.
 
-5. Security Risks:
+At the core of TS-PAY are smart contracts. These smart contracts operate on the blockchain in a fully transparent and tamper-proof manner, thanks to pre-coded rules and conditions. Users can set various triggering conditions within TS-PAY smart contracts, including time, amount, recipient, and more. Once these rules are set, smart contracts automatically execute when specific conditions are met, ensuring highly reliable and secure transactions.
 
-Hackers or other malicious groups or organizations may attempt to disrupt SPX or the Touch Space ecosystem in various ways, including but not limited to malicious attacks, denial-of-service attacks, consensus-based attacks, Sybil attacks, money laundering, and fraud. Additionally, there is a risk that third parties or Foundation members or their branches may intentionally or unintentionally introduce vulnerabilities that pose threats to the core infrastructure of SPX or the Touch Space ecosystem and may have various impacts on SPX or the Touch Space ecosystem.
+![](https://s2.loli.net/2023/10/14/zOtfrQZ8ju6RBCg.png)
 
-6. Other Risks:
+TS-PAY provides a novel solution for the secure storage of digital assets. Traditional digital wallets often rely on private keys, and the loss or hacking of these private keys can pose risks to users' digital assets. However, in TS-PAY, due to the security and preset rules of smart contracts, the secure storage of digital assets is significantly enhanced. Users no longer need to worry about losing their private keys or falling victim to hacking because they can rely on TS-PAY's smart contracts to protect their digital wealth.
 
-In addition to the above risks, there are other risks associated with your purchase, holding, and use of SPX through secondary markets, including those that the Foundation cannot predict. These risks may also evolve into unforeseen situations or combinations of the above risks. You should conduct thorough due diligence on the Foundation and its affiliated entities.
+TS-PAY super-automated wallet also allows users to interact with decentralized applications (DApps). This means users can easily participate in the digital asset ecosystem, including DeFi and the NFT market, without being limited to traditional centralized exchanges. Additionally, TS-PAY offers a unique feature wherein users can set up transaction insurance positions, which quantifies and manages personal asset risk. This provides users with a more flexible asset management method, helping them better withstand market fluctuations.
 
+![](https://s2.loli.net/2023/10/14/3Y2MfRkdKUJqz8P.png)
+![](https://s2.loli.net/2023/10/14/kAZLeOW6Ys5MCiD.png)
+![](https://s2.loli.net/2023/10/14/OWok2Ce8FmgfrdU.png)
+
+## 4.3 TSM Blockchain Information Platform
+
+TSM (Universal Information Platform) is a revolutionary project based on blockchain technology, aimed at redefining the way information is disseminated and value is distributed. Its vision is to connect people with information and deliver high-quality and diverse information to users efficiently and accurately, enabling them to gain a more comprehensive understanding of the world.
+
+What sets TSM apart is its integration of various cutting-edge technologies, including decentralized blockchain technology, content value algorithms, traffic value algorithms, big data analysis, and artificial intelligence. These technologies work together to make the value of content a measurable and tradable asset. This not only helps content creators, distributors, and consumers receive fair returns but also provides advertisers with more precise marketing opportunities to attract high-value users at a lower cost, ultimately creating a complete value ecosystem network.
+
+In TSM's global content ecosystem value network, different participants play key roles. Content producers contribute by uploading information, and their contributions do not directly generate revenue. Instead, they earn token rewards through likes, comments, shares, and other interactions from content consumers. This model encourages creators to produce more valuable content and motivates users to actively engage.
+
+Content distributors also play an essential role in the ecosystem. They participate in content distribution and value evaluation by browsing, commenting, liking, and sharing content. Sharing content on social media platforms can also earn token rewards, encouraging organic content propagation.
+
+Advertisers can place ads on the TSM platform, using tokens as payment. This not only provides advertisers with a cost-effective way to advertise but also helps users encounter more relevant and engaging ads.
+
+The TSM ecosystem also includes community building participants, such as community promotion ambassadors and witness nodes. They contribute to the platform's stable operation and community development and have the opportunity to receive corresponding rewards.
+
+In summary, TSM is a comprehensive information platform that combines blockchain, algorithms, big data, and artificial intelligence technologies, ushering in a revolutionary change in the production, dissemination, consumption, and value distribution of information. Through innovative incentive mechanisms and diverse participant roles, TSM aims to build a fairer, more efficient, and more engaging information world.
+![](https://s2.loli.net/2023/10/14/8PLMaY4iZ2umF3K.png)
+
+## 4.4 Web3 Nomadic Community
+
+The Web3 Nomadic Community is an offline social group built upon the unique features of the Touch Space platform. Its vision is to usher in a new era of social interaction through the power of the digital economy, highlighting the core value of interpersonal collaboration. The central tool of this social revolution is the Touch Space-based digital identity verification application, which completely transforms the way personal information is presented, encompassing dimensions such as identity, interests, background, and experiences. This innovative approach disrupts the fragmented, decentralized, and incomplete data storage methods of traditional society while discarding rigid, homogenized, and unpersonalized information. This not only significantly lowers the threshold for people to understand and interact with each other but also greatly reduces the cost and friction of communication.
+
+The successful establishment of the Web3 Nomadic Community relies on key features embedded within the Touch Space platform, such as built-in social functions, community incentive mechanisms, and KOL (Key Opinion Leader) participation. These elements work in synergy, enabling users to quickly find like-minded partners without potentially missing valuable opportunities, as was the case in the past. Moreover, different decentralized autonomous organizations (DAOs) are beginning to explore collaboration, and community members can work together in a collective manner, similar to traditional enterprises and organizations, to cooperate and create value. This collaborative model underscores the power and creativity of the community, opening up entirely new possibilities for social interaction.
+
+**Redefining Social Interaction**
+Through the integrity and credibility of digital identities, the Web3 Nomad Circle gives social interaction a whole new meaning, emphasizing authenticity and deep connections.
+
+**Personalized Communication**
+Breaking free from mundane homogenized information, the Web3 Nomad Circle encourages personalized communication, allowing eachuser to discover unique information and voices.
+
+**Community Collaboration**
+It not only provides a platform for collaboration among users but also encourages collaboration between different communities and DAOs, promoting the best practices of sharing and cooperation.
+
+**Efficiency in Social Interaction**
+Through digital technology, the Web3 Nomad Circle reduces the cost and friction of social interaction, enabling users to build meaningful relationships more easily.
+
+**New Business Models**
+The entirely new approach to social interaction offers more opportunities for businesses and organizations, enabling more innovative and sustainable business models through community collaboration and value sharing.
+
+Web3 Nomad: the social revolution of the Touch Space platform
+
+The Web3 Nomadic Community is an innovative social group that provides Touch Space platform users with a revolutionary social experience. It not only redefines social interactions but also demonstrates the power of the digital economy, offering individuals and communities more opportunities and benefits. The impact of this social revolution will continue to be profound, bringing about a thorough transformation in the way we perceive socialization and collaboration.
+
+# 5. Touch Space Core Team
+
+In order to ensure the smooth operation of the Touch Space platform, major investors and the founding core team emphasize talent in areas such as industry, blockchain, cryptocurrency technology, internet management, and more, as they represent the core productive force of the company.
+
+**CEO Christian**
+Ph.D. from Stanford University, former Senior Software Engineer at Google Inc., with 20 years of research and management experience.
+
+**CTO Daniel**
+Former Microsoft technology executive, with over 20 years of experience in encryption technology, in-depth research in blockchain, early blockchain investor, and years of investment experience.
+
+**COO JIKE**
+Extensive experience in various fields, including internet technology and market replacement, member of the UAE Blockchain Research Institute, member of the R3 Blockchain Alliance.
+
+**Chief Technical Advisor Johnson**
+Master's in Computer Information Science and Cryptography from McGill University in Canada, with rich experience in blockchain development and project management, a renowned cybersecurity expert.
+
+**CFO Chris**
+Former senior executive at a leading American corporation, member of the Risk Management Committee, with expertise in investor relations, financial oversight, and financial consulting.
+
+# 6. Development Plan
+
+**2023**
+
+**Q2:**
+- **Business Infrastructure:** Comprehensive development of Touch Space's business infrastructure to ensure the platform's stability and security.
+- **Application Solutions:** Completion of key development work on the digital nomad application solutions to establish a solid foundation for subsequent product design and development.
+
+**Q3:**
+- **Product Design:** Initiation of product design for Touch Space, ensuring user-friendliness and feature completeness.
+- **Development Schedule:** Formulation of a detailed product development schedule to ensure timely completion of work at each stage.
+
+**Q4:**
+- **Testing Phase:** Entry into the testing phase for Touch Space version 1.0, involving comprehensive functionality and performance testing.
+- **NFT Design and Release:** Collaboration with renowned design agencies for the design and release of the Genesis series NFTs.
+- **Digital Token Issuance:** Official issuance of the platform token SPX to support future ecosystem development and operations.
+
+**2024**
+
+**Q1:**
+- **Official Launch:** Official launch of the Touch Space platform, providing a new work and social experience for digital nomads.
+- **Brand Building:** Commencement of global brand-building activities to increase the visibility and impact of Touch Space.
+- **Institutional Partnerships:** Collaboration with high-quality institutions worldwide to provide platform users with more work and cooperation opportunities.
+- **Community Activities:** Organization of various community activities to enhance interaction and communication with users, continually improving platform functionality and services.
+- **KOL Recruitment:** Official initiation of the KOL whitelist recruitment campaign to attract more influential figures to join the platform.
+
+**Q2 to Q4:**
+- **Ecosystem Development:** Gradual enrichment of the Touch Space ecosystem, introducing more application scenarios and functional modules.
+- **Globalization of DAOs:** Full realization of globalized operation for DAOs, strengthening cooperation with global users and partners.
+- **Ecosystem Enhancement:** Continuous improvement of the platform's ecosystem to provide users with more comprehensive and rich services.
+
+**7. Disclaimer**
+
+You acknowledge and agree that there are various risks involved in the purchase/holding of SPX and the use of SPX, as follows:
+
+1. **Jurisdiction and Enforcement Risks:** In many jurisdictions, it is unclear or undecided how SPX and the legal and policy framework surrounding blockchain technology organizations will be regulated. Regulatory actions may significantly affect SPX or the Touch Space ecosystem. Regulatory actions or changes in law or regulation could lead to the cessation of operations in such jurisdiction, and the Foundation (or its affiliates) may not be able to operate in such jurisdiction under necessary regulatory approvals.
+
+2. **Market Competition Risks:** There is a possibility that an alternative network technology emerges, which uses the same or similar code and protocol as SPX or the Touch Space ecosystem. The Touch Space ecosystem may need to compete with such alternative technologies, potentially impacting the SPX business.
+
+3. **Risk of Team Member Departures:** The development of the Touch Space ecosystem depends on the ongoing cooperation of the current technical team and expert advisors who are highly knowledgeable and experienced in their respective fields. The departure of any member could have an impact on the Touch Space ecosystem or its future development.
+
+4. **Development Failure Risk:** The development of the Touch Space ecosystem may not continue as planned for various reasons, including but not limited to price declines in certain digital assets or virtual currencies or SPX, unforeseen technical difficulties, and lack of funds to operate and develop the platform.
+
+5. **Security Risks:** Hackers or other malicious groups or organizations may attempt to interfere with SPX or the Touch Space ecosystem in various ways, including but not limited to malicious attacks, denial of service attacks, consensus infrastructure attacks, Sybil attacks, money laundering, and fraud. Furthermore, there is a risk that third parties or Foundation members or their subsidiaries may intentionally or unintentionally introduce vulnerabilities, posing a threat to the core infrastructure of SPX or the Touch Space ecosystem and affecting the SPX or the Touch Space ecosystem significantly.
+
+6. **Other Risks:** In addition to the above risks, there are other risks associated with your purchase, holding, and use of SPX through secondary markets, including various unforeseeable circumstances that the Foundation cannot predict. These risks may evolve into various unforeseen circumstances or a combination of the above risks. You should conduct thorough due diligence on the Foundation and its affiliates.
