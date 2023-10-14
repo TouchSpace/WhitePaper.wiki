@@ -454,6 +454,7 @@ Advertisers can place ads on the TSM platform, using tokens as payment. This not
 The TSM ecosystem also includes community building participants, such as community promotion ambassadors and witness nodes. They contribute to the platform's stable operation and community development and have the opportunity to receive corresponding rewards.
 
 In summary, TSM is a comprehensive information platform that combines blockchain, algorithms, big data, and artificial intelligence technologies, ushering in a revolutionary change in the production, dissemination, consumption, and value distribution of information. Through innovative incentive mechanisms and diverse participant roles, TSM aims to build a fairer, more efficient, and more engaging information world.
+
 ![](https://s2.loli.net/2023/10/14/8PLMaY4iZ2umF3K.png)
 
 ## 4.4 Web3 Nomadic Community
