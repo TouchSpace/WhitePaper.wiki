@@ -41,7 +41,9 @@ As we observe the vibrant development of Web 3.0, it becomes evident that this d
 Throughout this process, an intriguing concept has emerged: "Digital Nomads." Digital Nomads are individuals who can freely roam, work, and live within Web 3.0. They are no longer restricted by geographical boundaries and can establish their careers, social circles, and economic systems within the virtual world. The emergence of Digital Nomads signifies a fundamental shift in work and lifestyle.
 
 Data from a report by MBO Partners, a company that provides support services for independent workers, reveals that there are currently over 15 million Americans who identify as Digital Nomads. In 2019, this number stood at only 7.3 million, representing a remarkable 112% growth rate over the span of two years.
+
 <img width="409" alt="image" src="https://github.com/TouchSpace/WhitePaper/assets/146180279/3ec89739-c5b2-45d9-867c-742af8dfc414">
+
 
 
 Digital Nomads typically possess a diversity of skills and an entrepreneurial spirit. They may be creators, entrepreneurs, educators, or social activists within virtual environments. Using various tools and resources available in the virtual world, they craft their virtual identities and careers. The lifestyle and career choices of Digital Nomads are highly personalized, reminiscent of the concept of traditional utopias.
@@ -51,7 +53,9 @@ While the Digital Nomad lifestyle is appealing, it also comes with challenges, s
 In this context, Web 3.0 is no longer merely a realm of virtual entertainment; it is shaping our careers and societal lifestyles. The rise of Digital Nomads reflects the transformation of the digital age and presents an opportunity for in-depth exploration of the interactions between Web 3.0, hyperautomation, and remote work. This understanding can help us better navigate and guide the future of digital spaces.
 ### 1.2.2 Scale of the Digital Nomad Community
 The data indicates that there are currently 35 million Digital Nomads worldwide. The organization "Global DNX," which focuses on borderless Digital Nomads, has projected that by 2035, the number of global Digital Nomads or those adopting the Digital Nomad lifestyle for remote work will reach 1 billion.
+
 <img width="541" alt="image" src="https://github.com/TouchSpace/WhitePaper/assets/146180279/5f4c7f77-a011-4559-a3e3-20ff6b5bd27e">
+
 Report by Peter Levels, founder of the "Nomad List" website, for the borderless Digital Nomad organization "Global DNX."
 
 **Diversity and Dispersity**
@@ -140,7 +144,9 @@ In terms of data analysis, the Touch Space platform conducts in-depth analysis o
 At the data processing level, the Touch Space platform employs various technical means, including data extraction, transformation, loading, and data mining, to process and refine data for better support of user requirements and decisions.
 
 In summary, the Touch Space platform provides comprehensive data support for a variety of users through multi-level data collection, management, analysis, and application, meeting various business and decision-making needs. Moreover, the platform actively integrates with external systems to achieve more extensive data applications and sharing.
+
 <img width="450" alt="image" src="https://github.com/TouchSpace/WhitePaper/assets/146180279/86eeb01d-29cc-44ce-af07-3f8432cbf134">
+
 ## 2.4 Touch Space Platform Architecture
 The Touch Space platform is a multi-layered system consisting of four key components: Data Integration, Storage & Computation, Data Services, and Data Analysis.
 
@@ -157,7 +163,9 @@ The Data Services component aims to provide efficient access and management of d
 The Data Analysis component is the core of the platform and includes multiple modules such as ad-hoc data queries, multidimensional data analysis, custom data reports, data management dashboards, and data analysis dashboards. These modules enable users to perform in-depth analysis and mining of data stored on the platform, extracting valuable insights and supporting data-driven decision-making.
 
 Through the collaboration of these components, the Touch Space platform provides a comprehensive solution for data collection, storage, services, and analysis, meeting diverse business needs and providing users with a highly scalable and customizable data management and analysis environment.
+
 <img width="461" alt="image" src="https://github.com/TouchSpace/WhitePaper/assets/146180279/305bb511-315e-4f50-9c16-33300889d53b">
+
 
 ## 2.5 Touch Space Application Features
 Touch Space has launched a unique comprehensive blockchain value management platform. Its uniqueness lies in the integration of traditional securities brokerage firms and blockchain brokers, while incorporating insurance concepts and the form of DAO (decentralized autonomous organization) to provide a new capital exchange and investment experience for corporate social financing and individual investors. The Touch Space platform is versatile and innovative, covering corporate financing, token value operations, blockchain insurance, and diversified financing businesses, marking the entry into a new era of digital capital exchange.
@@ -168,7 +176,9 @@ In the Touch Space ecosystem, user identities are represented in the form of NFT
 Touch Space's NFTs are created using advanced technology like SBT and ERC-6551, allowing generated NFTs to serve as proof of identity and wallets. These wallets are known as "Token Bound Accounts" (TBA), and control over TBAs is delegated to NFT holders, enabling NFT holders to use TBAs for on-chain operations. This mechanism makes it easy for Touch Space users to store earned tokens or other NFT assets in "TBA wallets."
 
 For example, users can store ETH and other NFTs in their TBA wallets within the Azuki BTA (Blockchain Token Account). Additionally, TBAs, acting as "wallets," can be used to interact with decentralized applications (dApps).
+
 <img width="415" alt="image" src="https://github.com/TouchSpace/WhitePaper/assets/146180279/2271688f-06aa-4d39-928d-a123473b93fa">
+
 The TBA approach allows Touch Space users to efficiently and conveniently perform various on-chain operations, enhancing user convenience across different scenarios.
 
 **Social:**
@@ -415,6 +425,7 @@ Total Token Supply | 210 million
 </body></html>
 
 <img width="468" alt="image" src="https://github.com/TouchSpace/WhitePaper/assets/146180279/d47fba81-fdca-46d4-a40d-be5bc87493d4">
+
 ## 3.2 Touch Space NFT
 ### 3.2.1 Platform NFT
 All user representations on the Touch Space platform are in the form of NFTs. This means that in the Touch Space environment, users must obtain or mint a Touch Space NFT to become actual users of Touch Space. In the early stages, NFTs will be distributed to users through minting.
@@ -722,7 +733,9 @@ At the core of TS-PAY are smart contracts. These smart contracts operate on the 
 The introduction of TS-PAY revolutionizes the security of digital asset storage. Traditional digital wallets typically rely on private keys, and the loss of a private key or a hacker's intrusion can put users' digital assets at risk. However, within TS-PAY, the enhanced security and preset rules of smart contracts significantly strengthen the security of digital asset storage. Users no longer need to worry about losing their private keys or falling victim to hacking, as they can rely on TS-PAY's smart contracts to safeguard their digital wealth.
 
 TS-PAY Ultra-Automation Wallet also enables users to interact with decentralized applications (DApps). This means users can easily participate in the digital asset ecosystem, including DeFi and NFT markets, without the limitations of traditional centralized exchanges. Furthermore, TS-PAY offers a unique feature, allowing users to set up transaction insurance pools, quantifying and managing personal asset risk. This provides users with a more flexible way of managing their assets and better coping with market volatility.
+
 <img width="414" alt="image" src="https://github.com/TouchSpace/WhitePaper/assets/146180279/0ce169a7-da84-40ba-b053-669501433038">
+
 
 ## 4.3 TSM Blockchain Information Platform
 * TSM (Universal Information Platform) is a revolutionary project based on blockchain technology, aiming to redefine the way information is disseminated and value is distributed. Its vision is to connect people with information, delivering high-quality and diverse information to users efficiently and accurately, helping them gain a more comprehensive understanding of the world.
@@ -745,7 +758,9 @@ In summary, TSM is a comprehensive information platform that integrates blockcha
 The Web3 Digital Nomads Circle is an offline community built on the unique features of the Touch Space platform. Its vision is to initiate a new era of social interaction through the power of the digital economy, highlighting the core value of interpersonal collaboration. The central tool of this social revolution is the Touch Space-based digital identity verification application, which fundamentally transforms the presentation of personal information, encompassing dimensions such as identity, interests, background, and experiences. This innovative initiative disrupts the fragmented, decentralized, and incomplete data storage of traditional societies and eliminates the rigidity, homogeneity, and lack of personalization in information. This not only significantly reduces the barriers to mutual understanding and interaction but also greatly reduces the cost and friction of communication.
 
 The successful establishment of the Web3 Digital Nomads Circle relies on key features such as the social functions integrated within the Touch Space platform, community incentive mechanisms, and KOL participation. These elements work together to enable users to quickly find like-minded partners without the risk of missing valuable opportunities as in the past. Furthermore, different decentralized autonomous organizations (DAOs) are beginning to explore cooperation. Community members can collaborate collectively, similar to traditional enterprises and organizations, creating value collectively. This collaboration model emphasizes the power and creativity of the community, bringing entirely new possibilities for social interaction.
+
 <img width="418" alt="image" src="https://github.com/TouchSpace/WhitePaper/assets/146180279/0b924df3-3b8e-43cd-beae-bb65d83fc43d">
+
 The Web3 Digital Nomads Circle is an innovative community that provides Touch Space platform users with a revolutionary social experience. It not only redefines social interaction but also showcases the power of the digital economy, providing individuals and communities with more opportunities
 # 5. Touch Space Core Team
 **CEO Christian**
